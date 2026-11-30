@@ -162,6 +162,9 @@ h3{font-size:var(--step-lead)}
 .modules summary{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--accent);text-decoration:underline;text-underline-offset:3px;cursor:pointer;list-style:none}
 .modules summary::-webkit-details-marker{display:none}
 .modules details[open] summary{margin-bottom:8px}
+.modules summary{gap:10px}
+.modules summary::after{content:"";flex:none;width:14px;height:14px;border:2px solid var(--accent);transition:background-color 160ms ease}
+.modules details[open] summary::after{background:var(--accent)}
 @media (hover:hover) and (pointer:fine){ .modules summary:hover{color:var(--accent-hover)} }
 @media (min-width: 960px){ .modules{grid-template-columns:1fr 1fr;column-gap:64px;row-gap:36px;align-items:start} }
 
@@ -261,6 +264,7 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
   .js .hero .sheet{animation:none}
   .js .hero-media{animation:none}
   .btn:active{transform:none}
+  .modules summary::after{transition:none}
 }
 </style>
 </head>
@@ -275,7 +279,7 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
       <div class="hero-text">
         <p class="lead">Un curso en video para sublimar tazas, playeras, gorras y termos en casa: del equipo que necesitas a tu primera pieza, paso a paso.</p>
         <a class="btn" href="https://go.hotmart.com/U108735969Q?ap=b74d" data-checkout="hero">Comprar el curso en Hotmart</a>
-        <p class="price-line">$843.32 MXN en total (IVA incluido)&nbsp;· Un solo pago&nbsp;· Garantía de 7 días</p>
+        <p class="price-line">$843.32 MXN en total (IVA incluido)&nbsp;· Pago único, sin suscripción&nbsp;· Garantía de 7 días</p>
         <p class="disclosure">Página de recomendación independiente: no somos la academia que imparte el curso.</p>
         <a class="temario-link" href="#temario">Ver el temario completo</a>
       </div>
@@ -301,7 +305,7 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
         <dl>
           <div>
             <dt>Tabla de tiempos y temperaturas</dt>
-            <dd>En Excel, con los tiempos y temperaturas para cada producto.</dd>
+            <dd>En Excel, con tiempos y temperaturas por producto.</dd>
           </div>
           <div>
             <dt>Guía de errores y soluciones</dt>
@@ -334,7 +338,7 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
             <img src="img/playeras-720.jpg" width="720" height="720" alt="Playeras blancas dobladas con un diseño a color estampado." loading="lazy" decoding="async">
           </picture>
           <h3>Playeras</h3>
-          <p>Sublimación directa, indirecta o mixta, pedrería y strass, y polvo transfer o poliamida.</p>
+          <p>Sublimación directa, indirecta o mixta, pedrería, estoperoles y strass, y polvo transfer o poliamida.</p>
         </li>
         <li>
           <picture>
@@ -360,8 +364,8 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
     <div class="container">
       <div class="sheet">
         <h2 id="temario-title" class="reveal" style="--i:0">Temario completo</h2>
-        <p class="temario-intro reveal" style="--i:1">Once módulos, en el orden en que aparecen en la plataforma del curso.</p>
-        <ol class="modules reveal" style="--i:2">
+        <p class="temario-intro reveal" style="--i:1">Once módulos, según el temario que publica la academia.</p>
+        <ol class="modules reveal" role="list" style="--i:2">
           <li>
             <h3>Módulo 1: Primeros pasos</h3>
             <p>Bienvenida y presentación del curso.</p>
@@ -392,13 +396,13 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
               <summary>Ver las 13 clases</summary>
               <ul class="squares">
                 <li>Sublimación directa.</li>
-                <li>Sublimación indirecta o mixta.</li>
-                <li>Pedrería, estoperoles y rhinestones.</li>
+                <li>Pedrería, estoperoles y strass.</li>
                 <li>Gorras.</li>
+                <li>Sublimación indirecta o mixta.</li>
                 <li>Termos.</li>
                 <li>Placa de aluminio.</li>
                 <li>Polvo transfer o poliamida.</li>
-                <li>Diseños tamaño A3 en una impresora A4.</li>
+                <li>Diseños tamaño A3 (casi doble carta) en una impresora A4.</li>
                 <li>Gorra con papel bifaz en plancha plana.</li>
                 <li>Limpieza de cabezal y prueba de inyectores.</li>
                 <li>Libreta de MDF.</li>
@@ -418,22 +422,22 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
                 <li>Taza mágica.</li>
                 <li>Taza blanca de 11 oz.</li>
                 <li>Vinil autoadhesivo.</li>
-                <li>Mockups de tazas.</li>
+                <li>Mockups de tazas (para mostrar tu diseño antes de imprimir).</li>
                 <li>Cómo recuperar una taza mal sublimada.</li>
               </ul>
             </details>
           </li>
           <li>
             <h3>Módulo 6: Proveedores</h3>
-            <p>Dónde comprar maquinaria, insumos y equipo, con consejos de compra.</p>
+            <p>Qué maquinaria, insumos y equipo comprar, y consejos para elegir proveedor.</p>
           </li>
           <li>
             <h3>Módulo 7: Preguntas frecuentes en video</h3>
             <p>Respuestas en video a las dudas más comunes.</p>
           </li>
           <li>
-            <h3>Módulo 8: Instalación de programas de diseño</h3>
-            <p>Instrucciones para instalar los programas de diseño que usa el curso.</p>
+            <h3>Módulo 8: Programas de diseño</h3>
+            <p>Qué tipo de programa usar para preparar tus diseños.</p>
           </li>
           <li>
             <h3>Módulo 9: Bonos de regalo</h3>
@@ -541,7 +545,7 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
       <div class="sheet ticket reveal" style="--i:0">
         <div class="ticket-main">
           <h2 id="price-title">Precio</h2>
-          <p class="price">$843.32 MXN<span> en total, un solo pago</span></p>
+          <p class="price">$843.32 MXN<span> en total, pago único, sin suscripción</span></p>
           <p class="terms">Son $727 MXN + $116.32 de IVA. El precio base del curso es de US$35; Hotmart te cobra en pesos y te muestra el monto exacto antes de pagar.</p>
           <p class="extra-note">En la página de pago pueden aparecer productos adicionales opcionales. No los necesitas para tomar el curso.</p>
           <a class="btn" href="https://go.hotmart.com/U108735969Q?ap=b74d" data-checkout="precio">Comprar el curso en Hotmart</a>
@@ -597,7 +601,7 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
     <div class="container">
       <div class="sheet reveal" style="--i:0">
         <h2 id="final-title">Tu primera taza, en casa</h2>
-        <p>$843.32 MXN en total (IVA incluido)&nbsp;· Un solo pago&nbsp;· Garantía de 7 días</p>
+        <p>$843.32 MXN en total (IVA incluido)&nbsp;· Pago único, sin suscripción&nbsp;· Garantía de 7 días</p>
         <a class="btn" href="https://go.hotmart.com/U108735969Q?ap=b74d" data-checkout="final">Comprar el curso en Hotmart</a>
       </div>
     </div>
