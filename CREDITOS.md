@@ -27,7 +27,11 @@ Material oficial de divulgação do produto 4832176 (Academia de Estampadores, J
 |---|---|
 | sublimacion/img/hero-* | "Creativos" > "Carruseles" > "Carrusel 2" (c2-4), recortada só na prensa e na pessoa, sem o título, o botão nem a mesa com as peças, e convertida |
 | sublimacion/img/tazas-* | "Carrusel 1" (c1-2), recortada só na caneca com a ilustração, sem textos, e convertida |
-| sublimacion/img/playeras-* | "Carrusel 1" (c1-3), recortada sem título e botão, e convertida |
-| sublimacion/img/gorras-* e termos-* | "Carrusel 1" (c1-4), recortadas sem título e selo, e convertidas |
+| sublimacion/img/prensa-* e gorras-blanco-* | "Carrusel 2" (c2-4), recortadas só na prensa e nas gorras sem estampar, sem título, botão nem peças com texto, e convertidas |
+| sublimacion/img/prensa-2-* | "Carrusel 1" (c1-4), recortada só na prensa e na impressora, sem título nem selo, e convertida |
+| sublimacion/img/playera-prensa-* | "Carrusel 1" (c1-3), recortada só na prensa com a playera sem estampa, sem título nem botão, e convertida |
+| sublimacion/img/termos-color-* | "Carrusel 2" (c2-3), recortada só nos termos sublimados, sem título nem selo, e convertida |
 | sublimacion/img/certificado-* | "Certificado" > "CERTIFICADO.jfif", convertida |
 | sublimacion/media/por-dentro-* | "Curso por dentro" > "El Rentable Negocio de la Sublimación (1).mp4": trecho de 31,1 a 34,0 s, recortado só na coluna dos títulos das aulas (512x640), desacelerado 1,5 vez, recodificado em H.264 sem a trilha de áudio, e um quadro como capa |
+
+Fontes: Red Hat Display e Red Hat Text (SIL Open Font License), hospedadas em sublimacion/fonts/.

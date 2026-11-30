@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Curso de sublimación desde cero | Tazas, playeras, gorras y termos</title>
-<meta name="description" content="Curso en video para aprender a sublimar tazas, playeras, gorras y termos en casa, paso a paso. US$35 + IVA ($843.32 MXN en México), pago único, con garantía de 7 días.">
-<meta name="theme-color" content="#f3f4f1">
+<meta name="description" content="$843.32 MXN con IVA incluido, pago único y garantía de 7 días: curso en video para aprender a sublimar tazas, playeras, gorras y termos en casa, paso a paso.">
+<meta name="theme-color" content="#f6f7f5">
 <meta property="og:title" content="Curso de sublimación desde cero | Tazas, playeras, gorras y termos">
-<meta property="og:description" content="Curso en video para aprender a sublimar tazas, playeras, gorras y termos en casa, paso a paso. US$35 + IVA ($843.32 MXN en México), pago único, con garantía de 7 días.">
+<meta property="og:description" content="$843.32 MXN con IVA incluido, pago único y garantía de 7 días: curso en video para aprender a sublimar tazas, playeras, gorras y termos en casa, paso a paso.">
 <meta property="og:locale" content="es_MX">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='8' fill='%23005f8f'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='8' fill='%23c8006e'/%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js')</script>
 <script>
 !function(f,b,e,v,n,t,s)
@@ -25,333 +25,499 @@ fbq('init', '2163835814262640');
 fbq('track', 'PageView');
 fbq('track', 'ViewContent', {content_name: 'Sublimacion desde cero', content_category: 'curso en línea', value: 35, currency: 'USD'});
 </script>
+<link rel="preload" href="fonts/red-hat-display-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/red-hat-text-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{
-  --bg:#f3f4f1; --surface:#e3e6e1; --ink:#15191d;
-  --paper:#ffffff; --paper-ink:#15191d;
-  --accent:#005f8f; --accent-ink:#ffffff; --accent-hover:#004b72;
-  --field:#15191d; --field-ink:#f3f4f1; --stripe:#d4007a;
-  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --step-small: 0.9375rem;
-  --step-body: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
-  --step-lead: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);
-  --step-head: clamp(2rem, 1.3rem + 3.2vw, 3.5rem);
-  --step-display: clamp(2rem, 8vw, 3.5rem);
-  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-  --gutter: 20px;
-  --section: 72px;
-  --sheet-py: 32px;
-  --sheet-px: 20px;
+@font-face{
+  font-family:"Red Hat Display";font-style:normal;font-weight:900;font-display:swap;
+  src:url(fonts/red-hat-display-900-latin.woff2) format("woff2");
+  unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-@media (min-width: 600px){ :root{ --gutter: 32px; --section: 96px; --sheet-py: 48px; --sheet-px: 40px; } }
-@media (min-width: 960px){ :root{ --gutter: 48px; --section: 144px; --sheet-py: 64px; --sheet-px: 64px; } }
+/* 400 e 500 vêm do mesmo arquivo variável. */
+@font-face{
+  font-family:"Red Hat Text";font-style:normal;font-weight:400 500;font-display:swap;
+  src:url(fonts/red-hat-text-latin.woff2) format("woff2");
+  unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root{
+  --paper:#f6f7f5; --surface:#e6e9e4; --ink:#111111; --on-dark:#f6f7f5;
+  --cyan:#1fb3e8; --yellow:#ffd500; --magenta:#c8006e; --magenta-hover:#a3005a; --key:#111111;
+  --display:"Red Hat Display", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --text:"Red Hat Text", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --fs-small:0.9375rem;
+  --fs-body:clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+  --fs-lead:clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);
+  --fs-head:clamp(2.5rem, 1.2rem + 5vw, 5.5rem);
+  --fs-display:9vw;
+  --gutter:16px;
+  --chapter:56px;
+  --ease-out:cubic-bezier(0.22,1,0.36,1);
+  --ease-in-out:cubic-bezier(0.65,0,0.35,1);
+}
+@media (min-width: 600px){ :root{ --fs-display:8.2vw; --gutter:24px; --chapter:96px; } }
+@media (min-width: 960px){ :root{ --fs-display:clamp(3.5rem, 5.4vw, 5.75rem); --gutter:32px; --chapter:128px; } }
 
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion: no-preference){ html{scroll-behavior:smooth} }
-#temario{scroll-margin-top:24px}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:var(--step-body);line-height:1.6}
-h1,h2,h3,p,ul,dl,dd{margin:0}
-ul{padding:0}
-::selection{background:var(--field);color:var(--field-ink)}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-/* O foco usa a tinta de cada superfície; no campo escuro o --ink sumiria. */
-.sheet :focus-visible{outline-color:var(--paper-ink)}
-.field :focus-visible{outline-color:var(--field-ink)}
-a{color:inherit;text-underline-offset:3px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--text);font-weight:400;font-size:var(--fs-body);line-height:1.55}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0}
+img{max-width:100%}
+::selection{background:var(--ink);color:var(--paper)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 
-h1,h2,h3{font-family:var(--sans);font-weight:800;letter-spacing:-0.03em;line-height:1.0}
-h2{font-size:var(--step-head)}
-h3{font-size:var(--step-lead)}
+a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+@media (hover:hover) and (pointer:fine){ a:hover{text-decoration-thickness:2px} }
 
-.container{max-width:1200px;margin-inline:auto;padding-inline:var(--gutter)}
-.block{margin-top:var(--section)}
+h1,h2,h3,.price,.mark,.wordmark{font-family:var(--display);font-weight:900;letter-spacing:-0.03em;line-height:0.95}
+h2{font-size:var(--fs-head)}
+h3{font-size:var(--fs-lead);letter-spacing:-0.01em;line-height:1.15}
 
-.sheet{position:relative;background:var(--paper);color:var(--paper-ink);padding:calc(var(--sheet-py) + 12px) var(--sheet-px) var(--sheet-py);border-radius:0}
-.sheet::before{content:"";position:absolute;top:0;left:0;width:100%;height:12px;background:var(--stripe)}
+.container{max-width:1440px;margin-inline:auto;padding-inline:var(--gutter)}
+@media (min-width: 960px){
+  .g12{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px}
+}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 32px;border-radius:0;background:var(--accent);color:var(--accent-ink);font-family:var(--sans);font-weight:600;font-size:var(--step-body);text-decoration:none;transition:transform 160ms ease-out, background-color 160ms ease}
+/* Capítulos de cor chapada, encostados um no outro */
+.ch-paper{background:var(--paper);color:var(--ink)}
+.ch-surface{background:var(--surface);color:var(--ink)}
+.ch-cyan{background:var(--cyan);color:var(--ink)}
+.ch-yellow{background:var(--yellow);color:var(--ink)}
+.ch-key{background:var(--key);color:var(--on-dark);--focus:var(--on-dark)}
+main > section{padding-block:var(--chapter)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 32px;border-radius:0;background:var(--magenta);color:#fff;font-family:var(--text);font-weight:500;font-size:var(--fs-body);text-decoration:none;transition:transform 160ms var(--ease-out), background-color 160ms ease}
+.btn:focus-visible{outline-color:var(--focus,var(--ink))}
 .btn:active{transform:scale(0.97)}
 .btn[aria-busy="true"]{opacity:.7;cursor:progress}
-@media (hover:hover) and (pointer:fine){ .btn:hover{background:var(--accent-hover)} }
+.btn--ink{background:var(--ink);color:var(--on-dark)}
+@media (hover:hover) and (pointer:fine){
+  .btn:hover{background:var(--magenta-hover)}
+  .btn--ink:hover{background:#2a2a2a}
+}
 @media (max-width: 599px){ .btn{width:100%} }
 
-/* Hero */
-.hero{padding-top:32px}
-.hero h1{font-size:var(--step-display);line-height:.98}
-.lead{font-size:var(--step-lead);max-width:36ch;margin-top:24px}
-.hero .btn{margin-top:32px}
-.price-line{font-size:var(--step-small);margin-top:12px}
-.disclosure{font-size:var(--step-small);margin-top:4px}
-.hero-media{display:block;margin:32px 0 0}
-.hero-media img{display:block;width:100%;height:auto;aspect-ratio:1100 / 629;object-fit:cover}
-.hero-media figcaption{font-size:var(--step-small);margin-top:8px}
-@media (min-width: 960px){
-  .hero{padding-top:72px}
-  .hero .sheet{display:grid;grid-template-columns:repeat(12,1fr);column-gap:32px;row-gap:32px;align-items:center}
-  .hero h1{grid-column:1 / 13;font-size:clamp(3.5rem, 5.5vw, 5.5rem)}
-  .hero-text{grid-column:1 / 7}
-  .hero-text .lead{margin-top:0}
-  .hero-media{grid-column:7 / 13;margin-top:0}
+/* Cabeçalho */
+.site-header{background:var(--paper)}
+.bar{display:flex;align-items:stretch;height:48px}
+.bar-left{display:flex;flex:1 1 auto}
+.wordmark{display:flex;align-items:center;margin:0;padding:0 16px;background:var(--key);color:var(--on-dark);font-size:var(--fs-body)}
+.tab{display:flex;align-items:center;flex:1 1 auto;gap:20px;padding:0 16px;background:var(--cyan);color:var(--ink);--focus:var(--ink)}
+.tab a{font-family:var(--text);font-weight:500;font-size:var(--fs-small);padding-block:14px}
+.tab .tab-calc{display:none}
+.bar-action{display:none}
+@media (min-width: 600px){
+  .bar{height:56px}
+  .wordmark{padding:0 24px;font-size:var(--fs-lead)}
+  .tab{gap:28px;padding:0 24px}
+  .tab .tab-calc{display:inline}
+  .bar-action{display:flex;align-items:center;margin-left:auto;padding:0 var(--gutter);font-weight:500;font-size:var(--fs-small)}
 }
-@keyframes sheet-in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-.js .hero .sheet{animation:sheet-in 600ms var(--ease-out) both}
-@keyframes media-in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-.js .hero-media{animation:media-in 600ms var(--ease-out) 120ms both}
-.temario-link{display:inline-block;padding-block:12px;margin-top:4px;font-weight:700;color:var(--accent)}
-@media (hover:hover) and (pointer:fine){ .temario-link:hover{color:var(--accent-hover)} }
-
-/* Tiempo y temperatura */
-.errors{background:var(--surface);padding-block:48px}
-.errors-intro p{max-width:52ch;margin-top:24px}
-.errors-list{margin-top:32px}
-.errors dt{font-size:var(--step-lead);font-weight:800;line-height:1.2}
-.errors dd{margin:8px 0 24px;max-width:52ch}
-.errors-list > p{max-width:52ch}
-@media (min-width: 600px){ .errors{padding-block:72px} }
-@media (min-width: 600px){ .errors dl{display:grid;grid-template-columns:1fr 1fr;column-gap:32px} }
 @media (min-width: 960px){
-  .errors .container{display:grid;grid-template-columns:repeat(12,1fr);column-gap:32px;align-items:start}
-  .errors-intro{grid-column:1 / 6}
-  .errors-list{grid-column:7 / 13;margin-top:0}
-  .errors dl{grid-template-columns:1fr}
+  .bar-left{flex:0 0 auto;width:42%}
+}
+
+/* Hero */
+.hero{padding-top:0}
+.mosaic{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;height:clamp(220px,34vh,300px);height:clamp(220px,34svh,300px)}
+.cell{position:relative;overflow:hidden;min-width:0;min-height:0}
+.cell picture{display:block;width:100%;height:100%}
+.cell img{width:100%;height:100%;object-fit:cover;display:block}
+.tile{background:var(--paper)}
+.m-cyan{background:var(--cyan)}
+.m-magenta{background:var(--magenta)}
+.m-yellow{background:var(--yellow)}
+.m-key{background:var(--key)}
+.m-prensa{grid-column:1;grid-row:1 / 3}
+.m-taller{grid-column:2 / 4;grid-row:1}
+.m-cyan{grid-column:2;grid-row:2}
+.m-magenta{grid-column:3;grid-row:2}
+.m-gorras,.m-tazas,.m-termos,.m-yellow,.m-key{display:none}
+@media (min-width: 600px){
+  .mosaic{grid-template-columns:repeat(6,1fr);height:clamp(240px,30vh,320px);height:clamp(240px,30svh,320px)}
+  .m-gorras,.m-tazas,.m-termos,.m-yellow,.m-key{display:block}
+  .m-prensa{grid-column:1;grid-row:1 / 3}
+  .m-cyan{grid-column:2;grid-row:1}
+  .m-taller{grid-column:3 / 5;grid-row:1}
+  .m-magenta{grid-column:5;grid-row:1 / 3}
+  .m-gorras{grid-column:6;grid-row:1}
+  .m-tazas{grid-column:2;grid-row:2}
+  .m-yellow{grid-column:3;grid-row:2}
+  .m-termos{grid-column:4;grid-row:2}
+  .m-key{grid-column:6;grid-row:2}
+}
+@media (min-width: 960px){
+  .mosaic{height:clamp(300px,46vh,520px);height:clamp(300px,46svh,520px)}
+}
+.mosaic-note{font-size:var(--fs-small);margin-top:4px;text-align:left}
+
+.hero-body{margin-top:32px}
+.hero h1{font-size:var(--fs-display)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:0.08em;margin-bottom:-0.08em}
+.hero h1 .line > span{display:block;white-space:nowrap}
+.lead{font-size:var(--fs-lead);line-height:1.35;max-width:30ch;margin-top:24px}
+.hero-actions{margin-top:32px}
+.price-line{font-size:var(--fs-small);margin-top:12px}
+.disclosure{font-size:var(--fs-small);margin-top:4px}
+.temario-link{display:inline-block;padding-block:12px;font-size:var(--fs-small);font-weight:500}
+@media (min-width: 600px){ .hero-body{margin-top:48px} }
+@media (min-width: 960px){
+  .hero-body{margin-top:72px;grid-template-rows:auto auto}
+  .hero h1{grid-column:6 / 13;grid-row:1}
+  .hero .lead{grid-column:1 / 5;grid-row:1;align-self:end;margin-top:0}
+  .hero-actions{grid-column:6 / 13;grid-row:2;margin-top:40px}
 }
 
 /* Lo que vas a sublimar */
-.products-intro p{max-width:52ch;margin-top:24px}
-.products-list{list-style:none;display:grid;grid-template-columns:1fr;row-gap:24px;margin-top:32px}
-.products-list li{display:grid;grid-template-columns:112px 1fr;column-gap:16px;align-items:start;align-content:start}
+.products-intro{max-width:52ch;margin-top:24px}
+.products-list{list-style:none;display:grid;grid-template-columns:1fr;row-gap:32px;margin-top:40px}
+.products-list li{display:grid;grid-template-columns:112px 1fr;grid-template-rows:auto 1fr;column-gap:16px;align-items:start}
 /* A imagem ocupa as duas linhas do item para que título e texto fiquem juntos à direita. */
-.products-list picture{grid-row:span 2}
+.products-list picture{grid-row:1 / 3;grid-column:1}
 .products-list img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
-.products-list h3{font-size:var(--step-lead)}
-.products-list p{margin-top:4px;max-width:40ch}
+.products-list h3{grid-column:2}
+.products-list p{grid-column:2;margin-top:8px;max-width:40ch}
 @media (min-width: 600px){
-  .products-list{grid-template-columns:1fr 1fr;column-gap:32px;row-gap:32px}
-  .products-list li{grid-template-columns:140px 1fr}
+  .products-list{row-gap:40px}
+  .products-list li{grid-template-columns:160px 1fr;column-gap:24px}
 }
 @media (min-width: 960px){
-  .products-list{grid-template-columns:repeat(4,1fr);column-gap:24px}
-  .products-list li{display:block}
-  .products-list h3{margin-top:16px}
-  .products-list p{margin-top:8px}
+  .products-list{grid-template-columns:1fr 1fr;column-gap:64px;row-gap:56px;margin-top:64px}
+  .products-list li{grid-template-columns:280px 1fr}
 }
 
-/* Listas com marcador quadrado */
-.squares{list-style:none}
-.squares li{display:flex;gap:16px}
-.squares li + li{margin-top:12px}
-.squares li::before{content:"";flex:none;width:10px;height:10px;margin-top:.55em;background:var(--accent)}
+/* Recorte em retrato: desce o enquadramento para manter o lençol e a plancha nos cortes 1:1 e 3:2. */
+.playera-img{object-position:50% 72%}
 
-/* El curso por dentro */
-.inside-intro p{max-width:52ch;margin-top:24px}
-.inside-video{margin-top:32px}
-.inside-video video{max-width:512px}
+/* Sin adivinar la temperatura */
+.temp-intro{max-width:52ch;margin-top:24px}
+.temp-figure{width:100%;margin-top:32px}
+.temp-figure picture{display:block}
+.temp-figure img{display:block;width:100%;height:auto;aspect-ratio:3 / 2;object-fit:cover}
+.temp-figure figcaption{font-size:var(--fs-small);margin-top:8px}
+.temp-rows{list-style:none;display:grid;row-gap:64px;margin-top:80px}
+.temp-rows p{max-width:34ch;margin-top:8px}
+.temp-rows .temp-solo{font-size:var(--fs-lead);line-height:1.35;margin-top:0}
+.temp-rows figure picture{display:block}
+.temp-rows img{display:block;width:100%;height:auto;object-fit:cover}
+/* No celular as fotos das linhas repetem as da seção de produtos. */
+.temp-rows figure{display:none}
+@media (min-width: 600px){
+  .temp-figure{max-width:560px}
+  .temp-rows{row-gap:104px}
+  .temp-rows li{display:grid;grid-template-columns:1fr 200px;column-gap:48px;align-items:start}
+  .temp-rows figure{display:block;grid-column:2;grid-row:1;width:100%}
+  .temp-rows li:nth-child(2) img{aspect-ratio:3 / 2}
+  .temp-rows li:nth-child(3) img{aspect-ratio:1}
+}
 @media (min-width: 960px){
-  .inside .container{display:grid;grid-template-columns:repeat(12,1fr);column-gap:32px;align-items:start}
-  .inside-intro{grid-column:1 / 6}
-  .inside-video{grid-column:6 / 13;margin-top:0}
+  .temp h2{grid-column:5 / 13;grid-row:1}
+  .temp-intro{grid-column:5 / 11;grid-row:2}
+  .temp-figure{grid-column:1 / 5;grid-row:1 / span 3;align-self:start;position:sticky;top:32px;max-width:none;margin-top:0}
+  .temp-figure img{aspect-ratio:4 / 5}
+  .temp-rows{grid-column:5 / 13;grid-row:3}
+  .temp-rows li{grid-template-columns:1fr auto}
+  .temp-rows li:nth-child(2) figure{width:320px}
+  .temp-rows li:nth-child(3) figure{width:180px}
 }
 
 /* Temario completo */
+#temario{scroll-margin-top:0}
 .temario-intro{max-width:52ch;margin-top:16px}
-.modules{list-style:none;padding:0;margin:40px 0 0;display:grid;row-gap:28px}
-.modules h3{font-size:var(--step-lead);line-height:1.2}
+.modules{list-style:none;display:grid;row-gap:28px;margin-top:40px}
 .modules p{margin-top:6px;max-width:60ch}
 .modules details{margin-top:4px}
-.modules summary{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--accent);text-decoration:underline;text-underline-offset:3px;cursor:pointer;list-style:none}
+.modules summary{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:500;text-decoration:underline;text-underline-offset:3px;cursor:pointer;list-style:none}
 .modules summary::-webkit-details-marker{display:none}
+.modules summary::after{content:"";flex:none;width:14px;height:14px;border:2px solid currentColor;transition:background-color 160ms ease}
 .modules details[open] summary{margin-bottom:8px}
-.modules summary{gap:10px}
-.modules summary::after{content:"";flex:none;width:14px;height:14px;border:2px solid var(--accent);transition:background-color 160ms ease}
-.modules details[open] summary::after{background:var(--accent)}
-@media (hover:hover) and (pointer:fine){ .modules summary:hover{color:var(--accent-hover)} }
-@media (min-width: 960px){ .modules{grid-template-columns:1fr 1fr;column-gap:64px;row-gap:36px;align-items:start} }
-
-/* Herramientas y acompañamiento */
-.tools h2{margin-bottom:48px}
-.tools dt{font-size:var(--step-lead);font-weight:800;line-height:1.2}
-.tools dd{margin:8px 0 32px;max-width:52ch}
-.tools figure{margin:0}
-.tools img{display:block;width:100%;height:auto;aspect-ratio:912 / 684}
-.tools figcaption{font-size:var(--step-small);margin-top:12px}
+.modules details[open] summary::after{background:currentColor}
+@media (hover:hover) and (pointer:fine){ .modules summary:hover{text-decoration-thickness:2px} }
+.squares{list-style:none}
+.squares li{display:flex;gap:16px}
+.squares li + li{margin-top:12px}
+.squares li::before{content:"";flex:none;width:10px;height:10px;margin-top:.55em;background:var(--yellow)}
+@media (min-width: 600px){
+  .modules{grid-template-columns:1fr 1fr;column-gap:64px;row-gap:40px;margin-top:48px;align-items:start}
+}
 @media (min-width: 960px){
-  .tools .container{display:grid;grid-template-columns:repeat(12,1fr);column-gap:32px;align-items:start}
-  .tools h2{grid-column:1 / 13}
+  .temario-head{grid-column:1 / 5;position:sticky;top:32px;align-self:start}
+  .modules{grid-column:5 / 13;margin-top:0}
+}
+
+/* El curso por dentro */
+.inside-text p{max-width:52ch;margin-top:24px}
+.inside-video{margin-top:32px}
+.inside-video video{width:100%;max-width:440px;height:auto;display:block;background:var(--ink)}
+@media (max-width: 599px){ .inside-video video{width:80%;max-width:320px} }
+.inside video:focus-visible,.inside video:focus-within{outline:3px solid var(--ink);outline-offset:3px}
+@media (min-width: 600px){
+  .inside .container{display:grid;grid-template-columns:5fr 7fr;column-gap:32px}
+  .inside-video{grid-column:1;grid-row:1;margin-top:0}
+  .inside-text{grid-column:2;grid-row:1;align-self:center}
+}
+@media (min-width: 960px){
+  .inside .container{grid-template-columns:repeat(12,1fr);column-gap:24px}
+  .inside-video{grid-column:1 / 6}
+  .inside-text{grid-column:7 / 13}
+}
+
+/* Herramientas y acompañamiento, Antes de comprar */
+.tools h2{margin-bottom:40px}
+.tools dt,.facts dt{font-family:var(--display);font-weight:900;font-size:var(--fs-lead);letter-spacing:-0.01em;line-height:1.15}
+.tools dd{margin:8px 0 32px;max-width:52ch}
+.tools figure{max-width:560px;margin-top:24px}
+.tools img{display:block;width:100%;height:auto;aspect-ratio:912 / 684}
+.tools figcaption{font-size:var(--fs-small);margin-top:12px}
+@media (min-width: 960px){
+  .tools .container{align-items:start}
+  .tools h2{grid-column:1 / 13;margin-bottom:56px}
   .tools dl{grid-column:1 / 7}
-  .tools figure{grid-column:8 / 13;position:sticky;top:32px}
+  .tools figure{grid-column:8 / 13;position:sticky;top:32px;max-width:none;margin-top:0}
+}
+.facts dl{margin-top:40px}
+.facts dd{font-size:var(--fs-body);margin:8px 0 32px;max-width:60ch}
+@media (min-width: 960px){
+  .facts .container{align-items:start}
+  .facts h2{grid-column:1 / 5}
+  .facts dl{grid-column:5 / 13;margin-top:0}
 }
 
 /* Calculadora */
-.field{background:var(--field);color:var(--field-ink);padding-block:72px}
-.calc-intro p{max-width:40ch;margin-top:24px}
+.calc-intro{max-width:46ch;margin-top:24px}
 .calc{margin-top:48px}
-.calc label{display:block;font-size:var(--step-body);font-weight:600}
-.calc input{display:block;width:100%;max-width:320px;min-height:52px;margin-top:8px;padding:0 16px;font:inherit;font-size:1.125rem;background:var(--paper);color:var(--paper-ink);border:2px solid var(--field-ink);border-radius:0}
-.calc input:focus-visible{outline:3px solid var(--field-ink);outline-offset:2px}
+.calc label{display:block;font-weight:500}
+.calc input{display:block;width:100%;max-width:320px;min-height:52px;margin-top:8px;padding:0 16px;font:inherit;font-size:var(--fs-body);background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:0}
+.calc input:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.calc input[aria-invalid="true"]{border-width:4px}
 .calc .row + .row{margin-top:24px}
-.calc-out{display:block;font-size:var(--step-lead);font-weight:700;margin-top:32px;font-variant-numeric:tabular-nums}
-.calc-out span{display:block;font-size:var(--step-body);font-weight:400}
-.calc-fixed{font-size:var(--step-small);margin-top:24px;max-width:40ch}
-.calc-note{font-size:var(--step-small);margin-top:16px;max-width:65ch}
-@media (min-width: 960px){
-  .field{padding-block:96px}
-  .calc-cols{display:grid;grid-template-columns:5fr 7fr;column-gap:48px;align-items:start}
-  .calc{margin-top:0}
+.calc-out{display:block;font-size:var(--fs-lead);font-weight:500;margin-top:32px;font-variant-numeric:tabular-nums}
+.calc-out span{display:block;font-size:var(--fs-body);font-weight:400}
+.sheet-a4{width:60%;margin-top:40px}
+.a4{display:block;width:100%;max-width:320px;height:auto}
+.strip{transition:opacity 200ms var(--ease-out)}
+.sheet-a4.is-calculated .s2,.sheet-a4.is-calculated .s3{opacity:.3}
+.sheet-a4 figcaption{font-size:var(--fs-small);margin-top:16px;max-width:40ch}
+.calc-note{font-size:var(--fs-small);margin-top:24px;max-width:46ch}
+@media (min-width: 600px){
+  .calc-ch .container{display:grid;grid-template-columns:1fr 220px;column-gap:40px;align-items:start}
+  .sheet-a4{width:100%;margin-top:0}
 }
-
-/* Antes de comprar */
-.facts h2{margin-bottom:48px}
-.facts dt{font-family:var(--sans);font-size:var(--step-lead);font-weight:800;line-height:1.2}
-.facts dd{font-size:var(--step-body);margin:8px 0 32px;max-width:60ch}
 @media (min-width: 960px){
-  .facts .container{display:grid;grid-template-columns:repeat(12,1fr);column-gap:32px;align-items:start}
-  .facts h2{grid-column:1 / 5;margin-bottom:0}
-  .facts dl{grid-column:5 / 13}
+  .calc-ch .container{grid-template-columns:repeat(12,1fr);column-gap:24px}
+  .calc-main{grid-column:1 / 7}
+  .calc-side{grid-column:8 / 13}
 }
 
 /* Precio: o tíquete */
-.ticket{clip-path:polygon(0 0, 100% 0, 100% calc(50% - 16px), calc(100% - 16px) 50%, 100% calc(50% + 16px), 100% 100%, 0 100%, 0 calc(50% + 16px), 16px 50%, 0 calc(50% - 16px))}
-@media (min-width: 960px){
-  .ticket{display:grid;grid-template-columns:7fr 5fr;column-gap:64px;align-items:start}
-  .ticket-side .guarantee{margin-top:0}
-}
-.price{font-family:var(--sans);font-size:clamp(2.75rem, 11vw, 5rem);font-weight:800;line-height:1;letter-spacing:-0.03em;margin-top:16px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.price span{display:block;margin-top:8px;font-family:var(--sans);font-size:var(--step-lead);font-weight:400;letter-spacing:normal;white-space:normal}
-.ticket .terms{margin-top:16px}
-.ticket .extra-note{margin-top:8px}
-.ticket .btn{margin-top:32px}
+.ticket{position:relative;max-width:1100px;margin-inline:auto}
+.ticket-main{background:var(--paper);color:var(--ink);padding:48px}
+.ticket-main .terms{margin-top:24px}
+.ticket-main .extra-note{margin-top:8px}
 .guarantee{margin-top:40px}
 .guarantee p{margin-top:12px;max-width:60ch}
-.ticket .note{font-size:var(--step-small);margin-top:24px}
-
-/* FAQ */
-.faq h2{margin-bottom:48px}
-.faq details{background:var(--surface);color:var(--ink)}
-.faq details + details{margin-top:8px}
-.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;padding:16px 24px;font-size:var(--step-body);font-weight:700;cursor:pointer;list-style:none}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";flex:none;width:20px;height:20px;border:2px solid var(--ink);transition:background-color 160ms ease}
-.faq details[open] summary::after{background:var(--accent)}
-.faq details p{padding:0 24px 24px;max-width:60ch}
+.ticket-main .note{font-size:var(--fs-small);margin-top:24px}
+.ticket-stub{position:relative;display:flex;flex-direction:column;justify-content:center;padding:48px 40px;background:var(--key);color:var(--on-dark);--focus:var(--on-dark)}
+.price{font-size:var(--fs-head);white-space:nowrap;font-variant-numeric:tabular-nums}
+.price-sub{margin-top:12px;font-family:var(--text);font-weight:400;font-size:var(--fs-body)}
+.pay{margin-top:8px;font-size:var(--fs-small);color:var(--on-dark)}
+.ticket-stub .btn{width:100%;margin-top:32px}
+/* Entalhes na junção das duas partes do tíquete */
+.ticket-stub::before,.ticket-stub::after{content:"";position:absolute;top:-14px;width:28px;height:28px;border-radius:50%;background:var(--yellow)}
+.ticket-stub::before{left:-14px}
+.ticket-stub::after{right:-14px}
+@media (max-width: 599px){ .ticket-stub{padding:40px 24px} }
 @media (min-width: 960px){
-  .faq .container{display:grid;grid-template-columns:repeat(12,1fr);column-gap:32px;align-items:start}
-  .faq h2{grid-column:1 / 5;margin-bottom:0}
-  .faq-list{grid-column:5 / 13}
+  .ticket{display:grid;grid-template-columns:minmax(0,1fr) auto;max-width:1240px}
+  /* O canhoto tem a largura do preço; os entalhes seguem a junção real. */
+  .ticket-stub::before,.ticket-stub::after{left:0;right:auto;transform:translateX(-50%)}
+  .ticket-stub::before{top:-14px}
+  .ticket-stub::after{top:auto;bottom:-14px}
 }
 
-/* Chamada final */
-.final h2{font-size:var(--step-head)}
-.final p{margin-top:24px}
-.final .btn{margin-top:32px}
+/* Preguntas frecuentes */
+.faq{padding-block:0}
+.faq-head{display:flex;align-items:flex-end;min-height:24vh;padding-block:56px 40px}
+.faq-head .container{width:100%}
+.faq-band{padding-block:32px}
+.faq-band p{margin-top:12px;max-width:60ch}
+@media (min-width: 600px){
+  .faq-head{min-height:32vh}
+  .faq-band{padding-block:56px}
+}
+@media (min-width: 960px){
+  .faq-band h3{grid-column:1 / 6}
+  .faq-band p{grid-column:7 / 13;margin-top:0}
+}
+
+/* Tu primera taza, en casa */
+.final-row{display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"main main" "photo key";gap:12px}
+.final-photo{grid-area:photo;height:120px;overflow:hidden}
+.final-photo picture{display:block;height:100%}
+.final-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.final-tile{grid-area:main;display:flex;flex-direction:column;justify-content:center;min-height:300px;padding:48px var(--gutter);background:var(--magenta);color:#fff;--focus:#fff}
+.final-tile h2{color:#fff}
+.final-tile p{margin-top:20px}
+.final-tile .btn{margin-top:32px;align-self:flex-start}
+.final-key{grid-area:key;height:120px;background:var(--key)}
+@media (max-width: 599px){ .final-tile .btn{align-self:stretch} }
+@media (min-width: 960px){
+  .final-row{grid-template-columns:1fr 6fr 1fr;grid-template-areas:"photo main key";column-gap:12px;row-gap:0;min-height:360px}
+  .final-photo,.final-key{height:auto}
+  .final-tile{padding:56px 40px}
+}
 
 /* Rodapé */
-footer{margin-top:96px;padding:48px 0;overflow:hidden}
-.mark{font-family:var(--sans);font-size:clamp(3.5rem, 15vw, 13rem);font-weight:800;letter-spacing:-0.03em;line-height:.85;color:var(--ink);white-space:nowrap;margin-bottom:48px}
-.legal{font-size:var(--step-small);color:var(--ink)}
-.legal p{max-width:70ch}
-.legal p + p{margin-top:12px}
-.legal nav{margin-top:12px}
-.legal nav a{display:inline-block;padding-block:12px;margin-right:24px}
+.site-footer{background:var(--key);color:var(--on-dark);--focus:var(--on-dark);padding:64px 0 32px;overflow:hidden}
+.legal-notes{font-size:var(--fs-small)}
+.legal-notes p{max-width:70ch}
+.legal-notes p + p{margin-top:12px}
+.back-top{display:inline-block;padding-block:12px;margin-top:12px;font-size:var(--fs-small)}
+.mark{font-size:15vw;line-height:.85;white-space:nowrap;margin:64px 0 40px;color:var(--on-dark)}
+.footer-bottom{display:flex;flex-direction:column;align-items:flex-start;gap:8px;font-size:var(--fs-small)}
+.footer-bottom nav a{display:inline-block;padding-block:12px;margin-right:24px}
+@media (min-width: 600px){
+  .site-footer{padding:96px 0 40px}
+  .mark{margin-top:120px}
+  .footer-bottom{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+}
+@media (min-width: 960px){
+  .footer-top{align-items:start}
+  .legal-notes{grid-column:1 / 8}
+  .back-top{grid-column:11 / 13;justify-self:end;margin-top:0}
+}
 
-/* Entrada abaixo da dobra */
-.js .reveal{opacity:0;transform:translateY(20px)}
-.js .reveal.is-in{opacity:1;transform:none;transition:opacity 500ms var(--ease-out),transform 500ms var(--ease-out);transition-delay:calc(var(--i,0) * 70ms)}
+/* Motion */
+@keyframes line-up{to{transform:none}}
+@keyframes fade-up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes print-pass{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.06)}}
+.js .hero h1 .line > span{transform:translateY(105%);animation:line-up 900ms var(--ease-out) forwards}
+.js .hero h1 .line + .line > span{animation-delay:110ms}
+.js .hero .lead,.js .hero .hero-actions{opacity:0;animation:fade-up 500ms var(--ease-out) 380ms forwards}
+/* A tinta da cor do papel recua da esquerda para a direita, como a cabeça de impressão. */
+.js .cell::after{content:"";position:absolute;inset:0;background:var(--paper);transform-origin:right;animation:print-pass 560ms var(--ease-in-out) forwards;animation-delay:calc(var(--c) * 70ms)}
+.m-prensa img{animation:drift 16s ease-in-out infinite alternate}
+.js .rv{opacity:0;transform:translateY(24px)}
+.js .rv.is-in{opacity:1;transform:none;transition:opacity 600ms var(--ease-out),transform 600ms var(--ease-out);transition-delay:calc(var(--i,0) * 80ms)}
 
 @media (prefers-reduced-motion: reduce){
-  .js .reveal{transform:none}
-  .js .reveal.is-in{transition:opacity 200ms var(--ease-out);transition-delay:0s}
-  .js .hero .sheet{animation:none}
-  .js .hero-media{animation:none}
+  .js .hero h1 .line > span{transform:none;animation:none}
+  .js .hero .lead,.js .hero .hero-actions{opacity:1;animation:none}
+  .js .cell::after{display:none}
+  .m-prensa img{animation:none}
+  .js .rv{transform:none}
+  .js .rv.is-in{transition:opacity 200ms var(--ease-out);transition-delay:0s}
   .btn:active{transform:none}
-  .modules summary::after{transition:none}
+  .modules summary::after,.strip{transition:none}
 }
 </style>
 </head>
 <body>
-<!-- Imagens e vídeo: material oficial de divulgação do produtor (Academia de Estampadores), liberado para afiliados na Hotmart. Origem em CREDITOS.md. -->
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2163835814262640&ev=PageView&noscript=1"></noscript>
 
-<header class="hero">
-  <div class="container">
-    <div class="sheet">
-      <h1>Aprende a sublimar desde cero</h1>
-      <div class="hero-text">
-        <p class="lead">Un curso en video para sublimar tazas, playeras, gorras y termos en casa: del equipo que necesitas a tu primera pieza, paso a paso.</p>
-        <a class="btn" href="https://go.hotmart.com/U108735969Q?ap=b74d" data-checkout="hero">Comprar el curso en Hotmart</a>
-        <p class="price-line">$843.32 MXN en total (IVA incluido)&nbsp;· Pago único, sin suscripción&nbsp;· Garantía de 7 días</p>
-        <p class="disclosure">Página de recomendación independiente: no somos la academia que imparte el curso.</p>
-        <a class="temario-link" href="#temario">Ver el temario completo</a>
-      </div>
-      <figure class="hero-media">
-        <picture>
-          <source type="image/webp" srcset="img/hero-660.webp 659w, img/hero-1100.webp 1100w" sizes="(min-width: 960px) 44vw, 100vw">
-          <img src="img/hero-1100.jpg" width="1100" height="629" alt="Taller de sublimación con una prensa térmica y una mujer con mandil junto a la mesa de trabajo." fetchpriority="high" decoding="async">
-        </picture>
-        <figcaption>Imagen ilustrativa.</figcaption>
-      </figure>
+<header class="site-header">
+  <div class="bar">
+    <div class="bar-left">
+      <p class="wordmark">sublimación</p>
+      <nav class="tab" aria-label="Secciones">
+        <a href="#temario">Temario</a>
+        <a class="tab-calc" href="#calculadora">Calculadora</a>
+        <a href="#precio">Precio</a>
+      </nav>
     </div>
+    <a class="bar-action" href="https://go.hotmart.com/U108735969Q?ap=b74d" data-checkout="nav">Comprar el curso</a>
   </div>
 </header>
 
 <main>
-  <section class="block errors" aria-labelledby="errors-title">
-    <div class="container">
-      <div class="errors-intro reveal" style="--i:0">
-        <h2 id="errors-title">Sin adivinar la temperatura</h2>
-        <p>En sublimación, cada pieza pide su tiempo y su temperatura en la prensa. El curso trae dos herramientas para que no lo aprendas a prueba y error.</p>
+  <section class="hero ch-paper" aria-labelledby="hero-title">
+    <div class="mosaic">
+      <div class="cell m-prensa" style="--c:0">
+        <picture>
+          <source type="image/webp" srcset="img/prensa-320.webp 320w, img/prensa-640.webp 640w" sizes="(min-width:600px) 17vw, 34vw">
+          <img src="img/prensa-640.jpg" width="640" height="700" alt="Prensa térmica de plancha plana abierta sobre una mesa de trabajo." fetchpriority="high" decoding="async">
+        </picture>
       </div>
-      <div class="errors-list reveal" style="--i:1">
-        <dl>
-          <div>
-            <dt>Tabla de tiempos y temperaturas</dt>
-            <dd>En Excel, con tiempos y temperaturas por producto.</dd>
-          </div>
-          <div>
-            <dt>Guía de errores y soluciones</dt>
-            <dd>Las fallas más comunes al sublimar y cómo corregirlas.</dd>
-          </div>
-        </dl>
-        <p>Y en el módulo de tazas, una clase para recuperar una taza mal sublimada.</p>
+      <div class="cell tile m-cyan" style="--c:1" aria-hidden="true"></div>
+      <div class="cell m-taller" style="--c:2">
+        <picture>
+          <source type="image/webp" srcset="img/hero-660.webp 659w, img/hero-1100.webp 1100w" sizes="(min-width:600px) 34vw, 67vw">
+          <img src="img/hero-1100.jpg" width="1100" height="629" alt="Taller de sublimación con una prensa térmica y una mujer con mandil junto a la mesa de trabajo." decoding="async">
+        </picture>
+      </div>
+      <div class="cell tile m-magenta" style="--c:4" aria-hidden="true"></div>
+      <div class="cell m-gorras" style="--c:5">
+        <picture>
+          <source type="image/webp" srcset="img/gorras-blanco-320.webp 320w, img/gorras-blanco-560.webp 560w" sizes="17vw">
+          <img src="img/gorras-blanco-560.jpg" width="560" height="560" alt="Gorras blancas sin estampar, listas para sublimar." loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="cell m-tazas" style="--c:1">
+        <picture>
+          <source type="image/webp" srcset="img/tazas-480.webp 480w, img/tazas-720.webp 720w" sizes="17vw">
+          <img src="img/tazas-720.jpg" width="720" height="720" alt="Tazas blancas sublimadas con una ilustración de familia." loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="cell tile m-yellow" style="--c:2" aria-hidden="true"></div>
+      <div class="cell m-termos" style="--c:3">
+        <picture>
+          <source type="image/webp" srcset="img/termos-color-320.webp 320w, img/termos-color-500.webp 500w" sizes="17vw">
+          <img src="img/termos-color-500.jpg" width="500" height="560" alt="Termos sublimados con diseños a color." loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="cell tile m-key" style="--c:5" aria-hidden="true"></div>
+    </div>
+    <div class="container">
+      <div class="hero-body g12">
+        <h1 id="hero-title"><span class="line"><span>Aprende a sublimar</span></span><span class="line"><span>desde cero</span></span></h1>
+        <p class="lead">Un curso en video para sublimar tazas, playeras, gorras y termos en casa: del equipo que necesitas a tu primera pieza, paso a paso.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://go.hotmart.com/U108735969Q?ap=b74d" data-checkout="hero">Comprar el curso</a>
+          <p class="price-line">$843.32 MXN en total (IVA incluido)&nbsp;· Pago único, sin suscripción&nbsp;· Garantía de 7 días</p>
+          <p class="disclosure">Página de recomendación independiente: no soy parte de la academia que imparte el curso.</p>
+          <p class="mosaic-note">Imágenes ilustrativas.</p>
+          <a class="temario-link" href="#temario">Ver el temario completo</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="block products" aria-labelledby="products-title">
+  <section class="products ch-cyan" aria-labelledby="products-title">
     <div class="container">
-      <div class="products-intro reveal" style="--i:0">
-        <h2 id="products-title">Lo que vas a sublimar</h2>
-        <p>Imágenes ilustrativas: muestran el tipo de productos que enseña el curso; no son trabajos de alumnos.</p>
-      </div>
-      <ul class="products-list reveal" role="list" aria-label="Productos que enseña el curso" style="--i:1">
-        <li>
+      <h2 id="products-title" class="rv" style="--i:0">Lo que vas a sublimar</h2>
+      <p class="products-intro rv" style="--i:1">Imágenes ilustrativas: muestran el tipo de productos que enseña el curso; no son trabajos de alumnos.</p>
+      <ul class="products-list" role="list" aria-label="Productos que enseña el curso">
+        <li class="rv" style="--i:2">
           <picture>
-            <source type="image/webp" srcset="img/tazas-480.webp 480w, img/tazas-720.webp 720w" sizes="(min-width: 960px) 25vw, 140px">
+            <source type="image/webp" srcset="img/tazas-480.webp 480w, img/tazas-720.webp 720w" sizes="(min-width:960px) 280px, (min-width:600px) 160px, 112px">
             <img src="img/tazas-720.jpg" width="720" height="720" alt="Tazas blancas sublimadas con una ilustración de familia." loading="lazy" decoding="async">
           </picture>
           <h3>Tazas</h3>
           <p>Un módulo de 7 clases: taza blanca de 11 oz, taza mágica, vinil autoadhesivo, mockups y cómo recuperar una taza mal sublimada.</p>
         </li>
-        <li>
+        <li class="rv" style="--i:3">
           <picture>
-            <source type="image/webp" srcset="img/playeras-480.webp 480w, img/playeras-720.webp 720w" sizes="(min-width: 960px) 25vw, 140px">
-            <img src="img/playeras-720.jpg" width="720" height="720" alt="Playeras blancas dobladas con un diseño a color estampado." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="img/playera-prensa-300.webp 300w" sizes="(min-width:960px) 280px, (min-width:600px) 160px, 112px">
+            <img class="playera-img" src="img/playera-prensa-300.jpg" width="300" height="500" alt="Playera blanca sobre la plancha de una prensa térmica." loading="lazy" decoding="async">
           </picture>
           <h3>Playeras</h3>
           <p>Sublimación directa, indirecta o mixta, pedrería, estoperoles y strass, y polvo transfer o poliamida.</p>
         </li>
-        <li>
+        <li class="rv" style="--i:4">
           <picture>
-            <source type="image/webp" srcset="img/gorras-480.webp 480w, img/gorras-720.webp 720w" sizes="(min-width: 960px) 25vw, 140px">
-            <img src="img/gorras-720.jpg" width="720" height="720" alt="Gorras sublimadas en rojo, negro y azul." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="img/gorras-blanco-320.webp 320w, img/gorras-blanco-560.webp 560w" sizes="(min-width:960px) 280px, (min-width:600px) 160px, 112px">
+            <img src="img/gorras-blanco-560.jpg" width="560" height="560" alt="Gorras blancas sin estampar, listas para sublimar." loading="lazy" decoding="async">
           </picture>
           <h3>Gorras</h3>
-          <p>Cómo sublimar gorras, y cómo estampar una gorra con papel bifaz en plancha plana.</p>
+          <p>Cómo sublimar gorras y cómo estampar una gorra con papel bifaz en plancha plana.</p>
         </li>
-        <li>
+        <li class="rv" style="--i:5">
           <picture>
-            <source type="image/webp" srcset="img/termos-480.webp 480w, img/termos-720.webp 720w" sizes="(min-width: 960px) 25vw, 140px">
-            <img src="img/termos-720.jpg" width="720" height="720" alt="Fila de termos blancos con tapa metálica." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="img/termos-color-320.webp 320w, img/termos-color-500.webp 500w" sizes="(min-width:960px) 280px, (min-width:600px) 160px, 112px">
+            <img src="img/termos-color-500.jpg" width="500" height="560" alt="Termos sublimados con diseños a color." loading="lazy" decoding="async">
           </picture>
           <h3>Termos</h3>
           <p>Sublimación de termos, además de placa de aluminio y libreta de MDF.</p>
@@ -360,110 +526,155 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
     </div>
   </section>
 
-  <section class="block temario" id="temario" aria-labelledby="temario-title">
-    <div class="container">
-      <div class="sheet">
-        <h2 id="temario-title" class="reveal" style="--i:0">Temario completo</h2>
-        <p class="temario-intro reveal" style="--i:1">Once módulos, según el temario que publica la academia.</p>
-        <ol class="modules reveal" role="list" style="--i:2">
-          <li>
-            <h3>Módulo 1: Primeros pasos</h3>
-            <p>Bienvenida y presentación del curso.</p>
-          </li>
-          <li>
-            <h3>Módulo 2: Grupos privados</h3>
-            <p>Acceso a los grupos de alumnos en Telegram y WhatsApp.</p>
-          </li>
-          <li>
-            <h3>Módulo 3: Conociendo el negocio</h3>
-            <p>Qué es la sublimación, qué equipo necesitas y cómo presentar tu marca.</p>
-            <details>
-              <summary>Ver los temas</summary>
-              <ul class="squares">
-                <li>Qué es la sublimación.</li>
-                <li>Qué telas se pueden sublimar y sobre qué fondos.</li>
-                <li>Ventajas, desventajas y recomendaciones importantes.</li>
-                <li>Equipo básico: computadora, prensa térmica e impresoras.</li>
-                <li>Cómo crear el nombre y el logo de tu marca.</li>
-                <li>Marketing digital para dar a conocer tus productos.</li>
-              </ul>
-            </details>
-          </li>
-          <li>
-            <h3>Módulo 4: Práctica</h3>
-            <p>13 clases paso a paso con distintas piezas y técnicas.</p>
-            <details>
-              <summary>Ver las 13 clases</summary>
-              <ul class="squares">
-                <li>Sublimación directa.</li>
-                <li>Pedrería, estoperoles y strass.</li>
-                <li>Gorras.</li>
-                <li>Sublimación indirecta o mixta.</li>
-                <li>Termos.</li>
-                <li>Placa de aluminio.</li>
-                <li>Polvo transfer o poliamida.</li>
-                <li>Diseños tamaño A3 (casi doble carta) en una impresora A4.</li>
-                <li>Gorra con papel bifaz en plancha plana.</li>
-                <li>Limpieza de cabezal y prueba de inyectores.</li>
-                <li>Libreta de MDF.</li>
-                <li>Playera con un diseño en caricatura.</li>
-                <li>Tres diseños de taza en una hoja A4.</li>
-              </ul>
-            </details>
-          </li>
-          <li>
-            <h3>Módulo 5: Sublimación de tazas</h3>
-            <p>7 clases dedicadas a las tazas.</p>
-            <details>
-              <summary>Ver las 7 clases</summary>
-              <ul class="squares">
-                <li>La plantilla para tazas.</li>
-                <li>El recuadro blanco.</li>
-                <li>Taza mágica.</li>
-                <li>Taza blanca de 11 oz.</li>
-                <li>Vinil autoadhesivo.</li>
-                <li>Mockups de tazas (para mostrar tu diseño antes de imprimir).</li>
-                <li>Cómo recuperar una taza mal sublimada.</li>
-              </ul>
-            </details>
-          </li>
-          <li>
-            <h3>Módulo 6: Proveedores</h3>
-            <p>Qué maquinaria, insumos y equipo comprar, y consejos para elegir proveedor.</p>
-          </li>
-          <li>
-            <h3>Módulo 7: Preguntas frecuentes en video</h3>
-            <p>Respuestas en video a las dudas más comunes.</p>
-          </li>
-          <li>
-            <h3>Módulo 8: Programas de diseño</h3>
-            <p>Qué tipo de programa usar para preparar tus diseños.</p>
-          </li>
-          <li>
-            <h3>Módulo 9: Bonos de regalo</h3>
-            <p>Paquetes de diseños para sublimar, la calculadora de costos y la tabla de tiempos y temperaturas.</p>
-          </li>
-          <li>
-            <h3>Módulo 10: Expansión del conocimiento</h3>
-            <p>Temas avanzados, como la impresión DTF.</p>
-          </li>
-          <li>
-            <h3>Módulo 11: Grabaciones de mentorías</h3>
-            <p>Las sesiones de mentoría grabadas, para verlas cuando quieras.</p>
-          </li>
-        </ol>
-      </div>
+  <section class="temp ch-yellow" aria-labelledby="errors-title">
+    <div class="container g12">
+      <h2 id="errors-title" class="rv" style="--i:0">Sin adivinar la temperatura</h2>
+      <p class="temp-intro rv" style="--i:1">En sublimación, cada pieza pide su tiempo y su temperatura en la prensa. El curso trae dos herramientas para que no lo aprendas a prueba y error.</p>
+      <figure class="temp-figure rv" style="--i:1">
+        <picture>
+          <source type="image/webp" srcset="img/prensa-2-320.webp 320w, img/prensa-2-620.webp 620w" sizes="(min-width:960px) 30vw, (min-width:600px) 560px, 100vw">
+          <img src="img/prensa-2-620.jpg" width="620" height="700" alt="Prensa térmica abierta junto a una impresora." loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Imagen ilustrativa.</figcaption>
+      </figure>
+      <ul class="temp-rows" role="list">
+        <li class="rv" style="--i:2">
+          <div>
+            <h3>Tabla de tiempos y temperaturas</h3>
+            <p>Una hoja de cálculo con tiempos y temperaturas.</p>
+          </div>
+        </li>
+        <li class="rv" style="--i:3">
+          <div>
+            <h3>Guía de errores y soluciones</h3>
+            <p>Las fallas más comunes al sublimar y cómo corregirlas.</p>
+          </div>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="img/playera-prensa-300.webp 300w" sizes="(min-width:960px) 320px, (min-width:600px) 200px, 70vw">
+              <img class="playera-img" src="img/playera-prensa-300.jpg" width="300" height="500" alt="Playera blanca sobre la plancha de una prensa térmica." loading="lazy" decoding="async">
+            </picture>
+          </figure>
+        </li>
+        <li class="rv" style="--i:4">
+          <div>
+            <p class="temp-solo">Y en el módulo de tazas, una clase para recuperar una taza mal sublimada.</p>
+          </div>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="img/tazas-480.webp 480w, img/tazas-720.webp 720w" sizes="(min-width:960px) 180px, (min-width:600px) 200px, 55vw">
+              <img src="img/tazas-720.jpg" width="720" height="720" alt="Tazas blancas sublimadas con una ilustración de familia." loading="lazy" decoding="async">
+            </picture>
+          </figure>
+        </li>
+      </ul>
     </div>
   </section>
 
-  <section class="block inside" aria-labelledby="inside-title">
-    <div class="container">
-      <div class="inside-intro reveal" style="--i:0">
-        <h2 id="inside-title">El curso por dentro</h2>
-        <p>Un recorrido corto por la lista de clases de práctica en la plataforma del curso.</p>
+  <section id="temario" class="temario ch-key" aria-labelledby="temario-title">
+    <div class="container g12">
+      <div class="temario-head">
+        <h2 id="temario-title" class="rv" style="--i:0">Temario completo</h2>
+        <p class="temario-intro rv" style="--i:1">Once módulos, según el temario que publica la academia.</p>
       </div>
-      <div class="inside-video reveal" style="--i:1">
-        <video controls muted preload="none" playsinline poster="media/por-dentro-poster.webp" width="512" height="640" aria-label="Recorrido por la plataforma del curso" style="width:100%;height:auto;display:block;background:var(--ink)">
+      <ol class="modules rv" role="list" style="--i:2">
+        <li>
+          <h3>Módulo 1: Primeros pasos</h3>
+          <p>Bienvenida y presentación del curso.</p>
+        </li>
+        <li>
+          <h3>Módulo 2: Grupos privados</h3>
+          <p>Acceso a los grupos de alumnos en Telegram y WhatsApp.</p>
+        </li>
+        <li>
+          <h3>Módulo 3: Conociendo el negocio</h3>
+          <p>Qué es la sublimación, qué equipo necesitas y cómo presentar tu marca.</p>
+          <details>
+            <summary>Ver los temas</summary>
+            <ul class="squares">
+              <li>Qué es la sublimación.</li>
+              <li>Qué telas se pueden sublimar y sobre qué fondos.</li>
+              <li>Ventajas, desventajas y recomendaciones importantes.</li>
+              <li>Equipo básico: computadora, prensa térmica e impresoras.</li>
+              <li>Cómo crear el nombre y el logo de tu marca.</li>
+              <li>Marketing digital para dar a conocer tus productos.</li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <h3>Módulo 4: Práctica</h3>
+          <p>13 clases paso a paso con distintas piezas y técnicas.</p>
+          <details>
+            <summary>Ver las 13 clases</summary>
+            <ul class="squares">
+              <li>Sublimación directa.</li>
+              <li>Pedrería, estoperoles y strass.</li>
+              <li>Gorras.</li>
+              <li>Sublimación indirecta o mixta.</li>
+              <li>Termos.</li>
+              <li>Placa de aluminio.</li>
+              <li>Polvo transfer o poliamida.</li>
+              <li>Diseños tamaño A3 (casi doble carta) en una impresora A4.</li>
+              <li>Gorra con papel bifaz en plancha plana.</li>
+              <li>Limpieza de cabezal y prueba de inyectores.</li>
+              <li>Libreta de MDF.</li>
+              <li>Playera con un diseño en caricatura.</li>
+              <li>Tres diseños de taza en una hoja A4.</li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <h3>Módulo 5: Sublimación de tazas</h3>
+          <p>7 clases dedicadas a las tazas.</p>
+          <details>
+            <summary>Ver las 7 clases</summary>
+            <ul class="squares">
+              <li>La plantilla para tazas.</li>
+              <li>El recuadro blanco.</li>
+              <li>Taza mágica.</li>
+              <li>Taza blanca de 11 oz.</li>
+              <li>Vinil autoadhesivo.</li>
+              <li>Mockups de tazas (para mostrar tu diseño antes de imprimir).</li>
+              <li>Cómo recuperar una taza mal sublimada.</li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <h3>Módulo 6: Proveedores</h3>
+          <p>Qué maquinaria, insumos y equipo comprar, y consejos para elegir proveedor.</p>
+        </li>
+        <li>
+          <h3>Módulo 7: Preguntas frecuentes en video</h3>
+          <p>Respuestas en video a las dudas más comunes.</p>
+        </li>
+        <li>
+          <h3>Módulo 8: Programas de diseño</h3>
+          <p>Qué programas de diseño usa el curso y cómo dejarlos listos en tu computadora.</p>
+        </li>
+        <li>
+          <h3>Módulo 9: Bonos de regalo</h3>
+          <p>Paquetes de diseños para sublimar, la calculadora de costos y la tabla de tiempos y temperaturas.</p>
+        </li>
+        <li>
+          <h3>Módulo 10: Expansión del conocimiento</h3>
+          <p>Temas avanzados, como la impresión DTF.</p>
+        </li>
+        <li>
+          <h3>Módulo 11: Grabaciones de mentorías</h3>
+          <p>Las sesiones de mentoría grabadas, para verlas cuando quieras.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="inside ch-paper" aria-labelledby="inside-title">
+    <div class="container">
+      <div class="inside-text">
+        <h2 id="inside-title" class="rv" style="--i:0">El curso por dentro</h2>
+        <p class="rv" style="--i:1">Un recorrido corto por la lista de clases de práctica en la plataforma del curso.</p>
+      </div>
+      <div class="inside-video rv" style="--i:2">
+        <video controls muted preload="none" playsinline poster="media/por-dentro-poster.webp" width="512" height="640" aria-label="Recorrido por la plataforma del curso">
           <source src="media/por-dentro.mp4" type="video/mp4">
           <a href="media/por-dentro.mp4">Ver el video</a>
         </video>
@@ -471,12 +682,12 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
     </div>
   </section>
 
-  <section class="block tools" aria-labelledby="tools-title">
-    <div class="container">
-      <h2 id="tools-title" class="reveal" style="--i:0">Herramientas y acompañamiento</h2>
-      <dl class="reveal" style="--i:1">
+  <section class="tools ch-surface" aria-labelledby="tools-title">
+    <div class="container g12">
+      <h2 id="tools-title" class="rv" style="--i:0">Herramientas y acompañamiento</h2>
+      <dl class="rv" style="--i:1">
         <dt>Calculadora de costos</dt>
-        <dd>Una hoja de Excel para sacar cuánto te cuesta cada pieza.</dd>
+        <dd>Una hoja de cálculo para sacar cuánto te cuesta cada pieza.</dd>
         <dt>Mentorías semanales</dt>
         <dd>En vivo por videollamada, para resolver tus dudas. Las sesiones quedan grabadas en el curso.</dd>
         <dt>Grupo privado de alumnos</dt>
@@ -486,9 +697,9 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
         <dt>Certificado</dt>
         <dd>Al terminar, lo descargas desde la plataforma.</dd>
       </dl>
-      <figure class="reveal" style="--i:2">
+      <figure class="rv" style="--i:2">
         <picture>
-          <source type="image/webp" srcset="img/certificado-640.webp 640w, img/certificado-912.webp 912w" sizes="(min-width: 960px) 38vw, 100vw">
+          <source type="image/webp" srcset="img/certificado-640.webp 640w, img/certificado-912.webp 912w" sizes="(min-width: 960px) 36vw, (min-width: 600px) 560px, 100vw">
           <img src="img/certificado-912.jpg" width="912" height="684" alt="Modelo del certificado de terminación del curso." loading="lazy" decoding="async">
         </picture>
         <figcaption>Modelo del certificado.</figcaption>
@@ -496,14 +707,12 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
     </div>
   </section>
 
-  <section class="block field" aria-labelledby="calc-title">
-    <div class="container calc-cols">
-      <div class="calc-intro reveal" style="--i:0">
-        <h2 id="calc-title">Saca la cuenta de una taza</h2>
-        <p>Escribe tus propios precios y mira cuánto te cuesta en materiales cada taza sublimada.</p>
-      </div>
-      <div class="reveal" style="--i:1">
-        <form class="calc" novalidate onsubmit="return false">
+  <section id="calculadora" class="calc-ch ch-cyan" aria-labelledby="calc-title">
+    <div class="container">
+      <div class="calc-main">
+        <h2 id="calc-title" class="rv" style="--i:0">Saca la cuenta de una taza</h2>
+        <p class="calc-intro rv" style="--i:1">Escribe tus propios precios y mira cuánto te cuesta en materiales cada taza sublimada.</p>
+        <form class="calc rv" novalidate onsubmit="return false" style="--i:2">
           <div class="row">
             <label for="mug">Taza blanca para sublimar, por pieza (MXN)</label>
             <input id="mug" name="mug" type="text" inputmode="decimal" autocomplete="off">
@@ -518,102 +727,135 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
           </div>
           <output class="calc-out" for="mug sheet ink" aria-live="polite">Escribe los tres datos para ver el costo.</output>
         </form>
-        <p class="calc-fixed">En una hoja A4 caben 3 diseños de taza: así lo enseña una de las clases.</p>
+      </div>
+      <div class="calc-side rv" style="--i:2">
+        <figure class="sheet-a4">
+          <svg class="a4" viewBox="0 0 210 297" role="img" aria-labelledby="a4-cap" focusable="false"><rect width="210" height="297" fill="#f6f7f5"/><rect class="strip s1" x="17" y="24" width="176" height="74" fill="#c8006e"/><rect class="strip s2" x="17" y="112" width="176" height="74" fill="#ffd500"/><rect class="strip s3" x="17" y="200" width="176" height="74" fill="#111111"/></svg>
+          <figcaption id="a4-cap">En una hoja A4 caben 3 diseños de taza: así lo enseña una de las clases.</figcaption>
+        </figure>
         <p class="calc-note">Es una cuenta simple, sin luz ni desgaste del equipo. El curso trae una calculadora de costos más completa. Nada de lo que escribes sale de tu navegador.</p>
       </div>
     </div>
   </section>
 
-  <section class="block facts" aria-labelledby="facts-title">
-    <div class="container">
-      <h2 id="facts-title" class="reveal" style="--i:0">Antes de comprar</h2>
-      <dl class="reveal" style="--i:1">
+  <section class="facts ch-paper" aria-labelledby="facts-title">
+    <div class="container g12">
+      <h2 id="facts-title" class="rv" style="--i:0">Antes de comprar</h2>
+      <dl class="rv" style="--i:1">
         <dt>Quién hace el curso</dt>
-        <dd>El curso se llama «El Rentable Negocio de la Sublimación» (así aparece en la página de pago de Hotmart) y lo imparte Johan Ramiro Torres Troncoso, de Academia de Estampadores. Esta página es una recomendación independiente: no somos la academia ni hablamos en su nombre.</dd>
+        <dd>El curso se llama &quot;El Rentable Negocio de la Sublimación&quot; (así aparece en la página de pago de Hotmart) y lo imparte Johan Ramiro Torres Troncoso, de Academia de Estampadores. Esta página es una recomendación independiente: no soy parte de la academia ni hablo en su nombre.</dd>
         <dt>Cómo son las clases</dt>
         <dd>Clases en video grabadas, en la plataforma de Hotmart. Las ves cuando quieras y el acceso no caduca.</dd>
         <dt>Qué no incluye</dt>
         <dd>El equipo y los insumos: prensa térmica, impresora, tintas, papel y piezas en blanco los compras tú. El curso trae un módulo de proveedores como guía.</dd>
         <dt>Si quieres vender</dt>
-        <dd>Lo que vendas depende de ti: el curso enseña la técnica, a calcular tus costos y a dar a conocer tus productos, pero no promete ventas ni ingresos.</dd>
+        <dd>Lo que vendas depende de ti: el curso enseña la técnica, a calcular tus costos y a dar a conocer tus productos, pero nadie puede garantizarte ventas ni ingresos.</dd>
       </dl>
     </div>
   </section>
 
-  <section class="block" id="precio" aria-labelledby="price-title">
+  <section id="precio" class="price-ch ch-yellow" aria-labelledby="price-title">
     <div class="container">
-      <div class="sheet ticket reveal" style="--i:0">
+      <div class="ticket">
         <div class="ticket-main">
           <h2 id="price-title">Precio</h2>
-          <p class="price">$843.32 MXN<span> en total, pago único, sin suscripción</span></p>
           <p class="terms">Son $727 MXN + $116.32 de IVA. El precio base del curso es de US$35; Hotmart te cobra en pesos y te muestra el monto exacto antes de pagar.</p>
           <p class="extra-note">En la página de pago pueden aparecer productos adicionales opcionales. No los necesitas para tomar el curso.</p>
-          <a class="btn" href="https://go.hotmart.com/U108735969Q?ap=b74d" data-checkout="precio">Comprar el curso en Hotmart</a>
-        </div>
-        <div class="ticket-side">
           <div class="guarantee">
             <h3>Garantía de 7 días</h3>
             <p>Si el curso no es para ti, pides el reembolso desde tu cuenta de Hotmart dentro de los 7 días posteriores a la compra.</p>
           </div>
           <p class="note">El pago se hace en Hotmart, la plataforma donde se vende el curso.</p>
         </div>
+        <div class="ticket-stub">
+          <p class="price">$843.32 MXN</p>
+          <p class="price-sub">en total, pago único, sin suscripción</p>
+          <p class="pay">Tarjeta de débito o crédito, o Mercado Pago.</p>
+          <a class="btn" href="https://go.hotmart.com/U108735969Q?ap=b74d" data-checkout="precio">Comprar el curso</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="block faq" aria-labelledby="faq-title">
-    <div class="container">
-      <h2 id="faq-title" class="reveal" style="--i:0">Preguntas frecuentes</h2>
-      <div class="faq-list reveal" style="--i:1">
-        <details name="faq" open>
-          <summary>¿Necesito experiencia?</summary>
-          <p>No. El curso empieza por qué es la sublimación, qué telas y fondos sirven y qué equipo necesitas, y después pasa a la práctica.</p>
-        </details>
-        <details name="faq">
-          <summary>¿No está todo esto gratis en internet?</summary>
-          <p>Hay videos sueltos. Aquí va en orden, del equipo a la primera taza, con la tabla de tiempos y temperaturas, la calculadora de costos y mentorías semanales para preguntar.</p>
-        </details>
-        <details name="faq">
-          <summary>¿Las clases son en vivo?</summary>
-          <p>Las clases son grabadas y las ves cuando quieras. Las mentorías semanales sí son en vivo, y quedan grabadas en el curso.</p>
-        </details>
-        <details name="faq">
-          <summary>¿El curso incluye el equipo?</summary>
-          <p>No. La prensa térmica, la impresora y los insumos los compras tú; el curso explica qué equipo elegir y trae un módulo de proveedores.</p>
-        </details>
-        <details name="faq">
-          <summary>¿Cuánto y cómo pago?</summary>
-          <p>Son $843.32 MXN en total ($727 + IVA), en un solo pago. Puedes pagar con tarjeta de débito o crédito o con Mercado Pago. Con tarjeta también puedes dividirlo en 3 o 6 pagos, que llevan cargo por financiamiento; Hotmart te muestra cada monto antes de pagar.</p>
-        </details>
-        <details name="faq">
-          <summary>¿Qué pasa si el curso no es para mí?</summary>
-          <p>Tienes 7 días de garantía: pides el reembolso desde tu cuenta de Hotmart dentro de ese plazo.</p>
-        </details>
-        <details name="faq">
-          <summary>¿Quién vende el curso?</summary>
-          <p>Johan Torres, de Academia de Estampadores, a través de Hotmart. Esta página es de un afiliado independiente que recomienda el curso y recibe una comisión si lo compras.</p>
-        </details>
+  <section class="faq" aria-labelledby="faq-title">
+    <div class="faq-head ch-cyan">
+      <div class="container">
+        <h2 id="faq-title">Preguntas frecuentes</h2>
+      </div>
+    </div>
+    <div class="faq-band ch-paper">
+      <div class="container g12">
+        <h3>¿Necesito experiencia?</h3>
+        <p>No. El curso empieza por qué es la sublimación, qué telas y fondos sirven y qué equipo necesitas, y después pasa a la práctica.</p>
+      </div>
+    </div>
+    <div class="faq-band ch-surface">
+      <div class="container g12">
+        <h3>¿No está todo esto gratis en internet?</h3>
+        <p>Hay videos sueltos. Aquí va en orden, del equipo a la primera taza, con la tabla de tiempos y temperaturas, la calculadora de costos y mentorías semanales para preguntar.</p>
+      </div>
+    </div>
+    <div class="faq-band ch-paper">
+      <div class="container g12">
+        <h3>¿Las clases son en vivo?</h3>
+        <p>Las clases son grabadas y las ves cuando quieras. Las mentorías semanales sí son en vivo, y quedan grabadas en el curso.</p>
+      </div>
+    </div>
+    <div class="faq-band ch-surface">
+      <div class="container g12">
+        <h3>¿El curso incluye el equipo?</h3>
+        <p>No. La prensa térmica, la impresora y los insumos los compras tú; el curso explica qué equipo elegir y trae un módulo de proveedores.</p>
+      </div>
+    </div>
+    <div class="faq-band ch-paper">
+      <div class="container g12">
+        <h3>¿Cuánto y cómo pago?</h3>
+        <p>Son $843.32 MXN en total ($727 + IVA) si pagas de contado. Puedes pagar con tarjeta de débito o crédito o con Mercado Pago. Con tarjeta también puedes pagarlo en 3 o 6 pagos, que llevan cargo por financiamiento; Hotmart te muestra cada monto antes de pagar.</p>
+      </div>
+    </div>
+    <div class="faq-band ch-surface">
+      <div class="container g12">
+        <h3>¿Qué pasa si el curso no es para mí?</h3>
+        <p>Tienes 7 días de garantía: pides el reembolso desde tu cuenta de Hotmart dentro de ese plazo.</p>
+      </div>
+    </div>
+    <div class="faq-band ch-paper">
+      <div class="container g12">
+        <h3>¿Quién vende el curso?</h3>
+        <p>Johan Torres, de Academia de Estampadores, a través de Hotmart. Soy un afiliado independiente: recomiendo el curso y recibo una comisión si lo compras.</p>
       </div>
     </div>
   </section>
 
-  <section class="block final" aria-labelledby="final-title">
-    <div class="container">
-      <div class="sheet reveal" style="--i:0">
+  <section class="final ch-paper" aria-labelledby="final-title">
+    <div class="final-row">
+      <div class="final-photo">
+        <picture>
+          <source type="image/webp" srcset="img/prensa-320.webp 320w, img/prensa-640.webp 640w" sizes="13vw">
+          <img src="img/prensa-640.jpg" width="640" height="700" alt="" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="final-tile">
         <h2 id="final-title">Tu primera taza, en casa</h2>
         <p>$843.32 MXN en total (IVA incluido)&nbsp;· Pago único, sin suscripción&nbsp;· Garantía de 7 días</p>
-        <a class="btn" href="https://go.hotmart.com/U108735969Q?ap=b74d" data-checkout="final">Comprar el curso en Hotmart</a>
+        <a class="btn btn--ink" href="https://go.hotmart.com/U108735969Q?ap=b74d" data-checkout="final">Comprar el curso</a>
       </div>
+      <div class="final-key" aria-hidden="true"></div>
     </div>
   </section>
 </main>
 
-<footer>
+<footer class="site-footer">
   <div class="container">
+    <div class="footer-top g12">
+      <div class="legal-notes">
+        <p>Soy un afiliado independiente: recomiendo este curso y recibo una comisión si lo compras. No soy el autor del curso. La compra se realiza en Hotmart.</p>
+        <p>Este sitio no forma parte del sitio web de Facebook ni de Meta Platforms, Inc. Además, este sitio no está respaldado por Facebook ni por Meta de ninguna manera. Facebook es una marca registrada de Meta Platforms, Inc.</p>
+      </div>
+      <a class="back-top" href="#hero-title">Volver arriba</a>
+    </div>
     <p class="mark" aria-hidden="true">sublimación</p>
-    <div class="legal">
-      <p>Somos afiliados independientes: recomendamos este curso y recibimos una comisión si lo compras. No somos el autor del curso. La compra se realiza en Hotmart.</p>
-      <p>Este sitio no forma parte del sitio web de Facebook ni de Meta Platforms, Inc. Además, este sitio no está respaldado por Facebook ni por Meta de ninguna manera. Facebook es una marca registrada de Meta Platforms, Inc.</p>
+    <div class="footer-bottom">
       <nav aria-label="Legal">
         <a href="../privacidad.html">Aviso de privacidad</a>
         <a href="../">Inicio</a>
@@ -625,7 +867,7 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
 
 <script>
 (function () {
-  var items = document.querySelectorAll('.reveal');
+  var items = document.querySelectorAll('.rv');
   if (!('IntersectionObserver' in window)) {
     items.forEach(function (el) { el.classList.add('is-in'); });
     return;
@@ -643,6 +885,7 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
 (function () {
   var form = document.querySelector('.calc');
   var out = form.querySelector('.calc-out');
+  var fig = document.querySelector('.sheet-a4');
   var inputs = [form.querySelector('#mug'), form.querySelector('#sheet'), form.querySelector('#ink')];
   var INITIAL = 'Escribe los tres datos para ver el costo.';
   var PER_SHEET = 3;
@@ -663,8 +906,8 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
       values.push(n);
     });
 
-    if (empty) { out.textContent = INITIAL; return; }
-    if (invalid) { out.textContent = 'Revisa los datos: usa solo números iguales o mayores que cero.'; return; }
+    if (empty) { out.textContent = INITIAL; fig.classList.toggle('is-calculated', false); return; }
+    if (invalid) { out.textContent = 'Revisa los datos: usa solo números iguales o mayores que cero.'; fig.classList.toggle('is-calculated', false); return; }
 
     var mug = values[0];
     var papel = (values[1] + values[2]) / PER_SHEET;
@@ -673,6 +916,7 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
     detail.textContent = 'Taza ' + money.format(mug) + ' + papel y tinta ' + money.format(papel) + ' (una hoja rinde 3 tazas)';
     out.textContent = 'Materiales por taza: ' + money.format(total) + ' MXN';
     out.appendChild(detail);
+    fig.classList.toggle('is-calculated', true);
   });
 })();
 
@@ -685,7 +929,7 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
   var adSrc = '';
   try {
     // Acento vira a letra base; o resto que não for letra, número ou _ vira _.
-    var raw = (new URLSearchParams(window.location.search).get('utm_content') || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    var raw = (new URLSearchParams(window.location.search).get('utm_content') || '').normalize('NFD').replace(/[̀-ͯ]/g, '');
     adSrc = raw.replace(/[^A-Za-z0-9_]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 50);
   } catch (err) { adSrc = ''; }
   if (adSrc) {
