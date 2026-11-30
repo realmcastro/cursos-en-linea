@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aprende a cantar desde cero | Curso en video</title>
+<meta name="description" content="Un curso grabado en dos niveles con una profesora de canto de Buenos Aires. Avanzas a tu ritmo, desde la primera clase.">
+<meta name="theme-color" content="#f7f9f8">
+<meta property="og:title" content="Aprende a cantar desde cero | Curso en video">
+<meta property="og:description" content="Un curso grabado en dos niveles con una profesora de canto de Buenos Aires. Avanzas a tu ritmo, desde la primera clase.">
+<meta property="og:locale" content="es_MX">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='8' fill='%2306525c'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2163835814262640');
+fbq('track', 'PageView');
+fbq('track', 'ViewContent', {content_name: 'Clases de canto desde cero', content_category: 'curso en línea', value: 578.84, currency: 'MXN'});
+</script>
+<style>
+:root{
+  --bg:#f7f9f8; --surface:#ebf0ee; --ink:#06525c;
+  --field:#06525c; --field-ink:#f7f9f8;
+  --font: ui-rounded, "SF Pro Rounded", "Nunito", "Varela Round", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --step-small: 0.9375rem;
+  --step-body: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+  --step-lead: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);
+  --step-head: clamp(2rem, 1.3rem + 3.2vw, 3.5rem);
+  --step-display: clamp(2.25rem, 9vw, 5rem);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --gutter: 20px;
+  --section: 72px;
+}
+@media (min-width: 600px){ :root{ --gutter: 32px; --section: 96px; } }
+@media (min-width: 960px){ :root{ --gutter: 48px; --section: 144px; } }
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:var(--step-body);line-height:1.5}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+ul{padding:0}
+::selection{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.field :focus-visible{outline-color:var(--field-ink)}
+a{color:inherit;text-underline-offset:3px}
+
+h1,h2,h3{font-weight:700;letter-spacing:-0.03em;line-height:1.0}
+h2{font-size:var(--step-head)}
+h3{font-size:var(--step-lead)}
+
+.container{max-width:1200px;margin-inline:auto;padding-inline:var(--gutter)}
+.block{margin-top:var(--section)}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 32px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;font-size:var(--step-body);text-decoration:none;transition:transform 160ms ease-out, background-color 160ms ease}
+.btn:active{transform:scale(0.97)}
+.btn[aria-busy="true"]{opacity:.7;cursor:progress}
+.btn--light{background:var(--field-ink);color:var(--ink)}
+@media (hover:hover) and (pointer:fine){
+  .btn:hover{background:#043d45}
+  .btn--light:hover{background:#dfe8e5}
+}
+@media (max-width: 599px){ .btn{width:100%} }
+
+/* Hero */
+.hero-grid{padding-top:48px;padding-bottom:0}
+.hero h1{font-size:var(--step-display);letter-spacing:-0.04em;line-height:0.95}
+.lead{font-size:var(--step-lead);max-width:34ch;margin-top:32px}
+.hero .btn{margin-top:32px}
+.price-line{font-size:var(--step-small);margin-top:12px;color:var(--ink)}
+/* O multiply fica no <picture>: a animação dele isola os filhos, e o branco da foto só some se a mistura for com o fundo da página. */
+.hero-media{display:block;margin-top:32px;mix-blend-mode:multiply}
+.hero-media img{display:block;width:100%;height:auto}
+@media (min-width: 960px){
+  .hero-grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:32px;row-gap:32px;align-items:center;padding-top:96px}
+  .hero h1{grid-column:1 / 13;font-size:clamp(3.5rem, 5.4vw, 5rem)}
+  .hero-text{grid-column:1 / 6}
+  .hero-text .lead{margin-top:0}
+  .hero-media{grid-column:6 / 13;margin-top:0}
+}
+@keyframes media-in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.js .hero-media{animation:media-in 600ms var(--ease-out) 120ms both}
+
+/* Conoce a la profesora */
+.teacher-intro p{font-size:var(--step-lead);max-width:34ch;margin-top:24px}
+.video-block{margin-top:32px}
+.video{position:relative;display:block;overflow:hidden;background:var(--surface)}
+.video img{display:block;width:100%;height:100%;object-fit:cover}
+.video picture{display:block;width:100%;height:100%}
+.video-frame{background:var(--surface)}
+.play{position:absolute;left:12px;bottom:12px;width:72px;height:72px;border-radius:999px;background:var(--ink);transition:transform 160ms ease-out}
+.play::before{content:"";position:absolute;inset:0;margin:auto;width:24px;height:28px;transform:translateX(3px);background:var(--bg);clip-path:polygon(0 0, 100% 50%, 0 100%)}
+.video:active .play{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){ .video:hover .play{transform:scale(1.06)} }
+.video-cap{font-size:var(--step-small);margin-top:12px}
+@media (min-width: 600px){ .play{left:16px;bottom:16px} }
+@media (min-width: 960px){
+  .teacher .container{display:grid;grid-template-columns:repeat(12,1fr);column-gap:32px;align-items:center}
+  .teacher-intro{grid-column:7 / 13;grid-row:1}
+  .video-main{grid-column:1 / 6;grid-row:1;margin-top:0}
+}
+
+/* Listas com marcador circular */
+.dots{list-style:none}
+.dots li{display:flex;gap:16px}
+.dots li + li{margin-top:16px}
+.dots li::before{content:"";flex:none;width:12px;height:12px;margin-top:.45em;border-radius:999px;background:var(--ink)}
+
+/* Qué aprendes */
+.learn h2{margin-bottom:48px}
+.levels h3{margin-bottom:24px}
+.level + .level{margin-top:48px}
+@media (min-width: 960px){
+  .levels{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}
+  .level + .level{margin-top:0}
+}
+.extra{margin-top:48px;background:var(--surface);padding:24px}
+.extra p{margin-top:12px;max-width:65ch}
+.extra-media{display:block;margin-bottom:24px;mix-blend-mode:multiply}
+.extra-media img{display:block;width:100%;height:auto}
+@media (min-width: 600px){ .extra{padding:32px} }
+@media (min-width: 960px){
+  .extra{display:grid;grid-template-columns:1fr 1.2fr;column-gap:48px;align-items:center}
+  .extra-text{grid-column:1;grid-row:1}
+  .extra-media{grid-column:2;grid-row:1;margin-bottom:0}
+}
+
+/* Tu ritmo */
+.field{background:var(--field);color:var(--field-ink)}
+.pace-band{padding-block:72px}
+@media (min-width: 960px){
+  .pace-band{padding-block:96px}
+  .pace-cols{display:grid;grid-template-columns:5fr 7fr;column-gap:48px;align-items:start}
+}
+.pace{margin-top:32px}
+.pace fieldset{border:0;padding:0;margin:0;min-width:0}
+.pace legend{padding:0;font-size:var(--step-body)}
+.pace-opts{display:flex;flex-wrap:nowrap;gap:6px;margin-top:16px}
+.pace-opts label{display:block;cursor:pointer}
+.pace-opts span{display:flex;align-items:center;justify-content:center;width:min(44px, calc((100vw - 40px - 36px) / 7));height:min(44px, calc((100vw - 40px - 36px) / 7));border:2px solid var(--field-ink);border-radius:999px;color:var(--field-ink);font-weight:700;transition:background-color 160ms ease, color 160ms ease}
+.pace-opts input:checked + span{background:var(--field-ink);color:var(--field)}
+.pace-opts input:focus-visible + span{outline:3px solid var(--field-ink);outline-offset:3px}
+@media (min-width: 600px){
+  .pace-opts{gap:12px}
+  .pace-opts span{width:56px;height:56px}
+}
+.pace-out{font-size:var(--step-lead);font-weight:700;margin-top:32px}
+.pace-grid{margin-top:24px}
+.pace-row{display:flex;gap:8px}
+.pace-row + .pace-row{margin-top:8px}
+.pace-row span{width:16px;height:16px;border-radius:999px;background:var(--field-ink)}
+.pace-note{font-size:var(--step-small);color:var(--field-ink);margin-top:24px}
+@media (min-width: 960px){ .pace-result .pace-out{margin-top:0} }
+
+/* Antes de comprar */
+.facts h2{margin-bottom:48px}
+.facts dt{font-size:var(--step-lead);font-weight:700;line-height:1.2}
+.facts dd{font-size:var(--step-body);margin:8px 0 32px 0;max-width:60ch}
+@media (min-width: 960px){
+  .facts .container{display:grid;grid-template-columns:repeat(12,1fr);column-gap:32px;align-items:start}
+  .facts h2{grid-column:1 / 5;margin-bottom:0}
+  .facts dl{grid-column:5 / 13}
+}
+
+/* Precio */
+/* container-type deixa 100cqw igual à largura útil da faixa, sem a barra de rolagem que entra no 100vw. */
+.price-band{display:grid;container-type:inline-size;--edge:max(var(--gutter), calc((100cqw - 1200px) / 2 + var(--gutter)))}
+.price-main,.price-side{padding:48px var(--gutter)}
+.price-main{padding-left:var(--edge)}
+.price-side{padding-right:var(--edge)}
+.price-side{background:var(--surface);color:var(--ink)}
+.price{font-size:clamp(3.5rem, 14vw, 7rem);font-weight:700;letter-spacing:-0.04em;line-height:1;margin-top:24px}
+.price span{font-size:var(--step-lead);font-weight:400;letter-spacing:normal}
+.price-main p:not(.price){max-width:44ch}
+.price-main .terms{margin-top:16px}
+.price-main .pay{margin-top:8px}
+.price-main .btn{margin-top:32px}
+.price-main .note{font-size:var(--step-small);margin-top:16px}
+.price-side h3{font-size:var(--step-head)}
+.price-side p{margin-top:24px;max-width:44ch}
+.disc{width:120px;height:120px;border-radius:50%;background:var(--ink);margin-top:48px}
+@media (min-width: 960px){
+  .price-band{grid-template-columns:7fr 5fr;align-items:stretch}
+  .price-main,.price-side{padding-block:72px}
+  .price-main{padding-right:48px}
+  .price-side{padding-left:48px}
+}
+
+/* FAQ */
+.faq h2{margin-bottom:48px}
+.faq details{background:var(--surface)}
+.faq details + details{margin-top:8px}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;padding:16px 24px;font-size:var(--step-body);font-weight:700;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:24px;height:24px;border:2px solid var(--ink);border-radius:999px;transition:background-color 160ms ease}
+.faq details[open] summary::after{background:var(--ink)}
+.faq details p{padding:0 24px 24px;max-width:60ch}
+@media (min-width: 960px){
+  .faq .container{display:grid;grid-template-columns:repeat(12,1fr);column-gap:32px;align-items:start}
+  .faq h2{grid-column:1 / 5;margin-bottom:0}
+  .faq-list{grid-column:5 / 13}
+}
+
+/* Chamada final */
+.final h2{font-size:var(--step-head)}
+.final p{margin-top:24px}
+.final .btn{margin-top:32px}
+@media (min-width: 600px){
+  .final .container{display:grid;grid-template-columns:1fr auto;column-gap:48px;align-items:end}
+  .final .btn{margin-top:0}
+}
+
+/* Rodapé */
+footer{margin-top:96px;background:var(--surface);padding:48px 0;overflow:hidden}
+.mark{font-size:clamp(4rem, 18vw, 15rem);font-weight:700;letter-spacing:-0.05em;line-height:.85;color:var(--ink);white-space:nowrap;margin-bottom:48px}
+.legal{font-size:var(--step-small)}
+.legal p{max-width:70ch}
+.legal p + p{margin-top:12px}
+.legal nav{margin-top:12px}
+.legal nav a{display:inline-block;padding-block:12px;margin-right:24px}
+
+/* Entrada abaixo da dobra */
+.js .reveal{opacity:0;transform:translateY(20px)}
+.js .reveal.is-in{opacity:1;transform:none;transition:opacity 500ms var(--ease-out),transform 500ms var(--ease-out);transition-delay:calc(var(--i,0) * 70ms)}
+
+@media (prefers-reduced-motion: reduce){
+  .js .reveal{transform:none}
+  .js .reveal.is-in{transition:opacity 200ms var(--ease-out);transition-delay:0s}
+  .js .hero-media{animation:none}
+  .video:hover .play,.video:active .play{transform:none}
+  .btn:active{transform:none}
+}
+</style>
+</head>
+<body>
+<!-- Imagens e vídeos: material oficial de divulgação da produtora (Estudio La Scala), liberado para afiliados na Hotmart. Origem em CREDITOS.md. -->
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2163835814262640&ev=PageView&noscript=1"></noscript>
+
+<header class="hero">
+  <div class="container hero-grid">
+    <h1>Aprende a cantar desde cero</h1>
+    <div class="hero-text">
+      <p class="lead">Un curso grabado en dos niveles con una profesora de canto de Buenos Aires. Avanzas a tu ritmo, desde la primera clase.</p>
+      <a class="btn" href="https://go.hotmart.com/G108733080J?dp=1" data-checkout="hero">Ver el curso en Hotmart</a>
+      <p class="price-line">$578.84 MXN, IVA incluido · Garantía de 7 días</p>
+    </div>
+    <picture class="hero-media">
+      <source type="image/webp" srcset="img/mockup-640.webp 640w, img/mockup-1120.webp 1120w" sizes="(min-width: 960px) 56vw, 100vw">
+      <img src="img/mockup-1120.jpg" width="1120" height="759" alt="El curso Canto desde cero en computadora, laptop, tablet y celular." fetchpriority="high" decoding="async">
+    </picture>
+  </div>
+</header>
+
+<main>
+  <section class="block teacher" aria-labelledby="teacher-title">
+    <div class="container">
+      <div class="teacher-intro reveal" style="--i:0">
+        <h2 id="teacher-title">Conoce a la profesora</h2>
+        <p>Noelia Gaspar Gandosi presenta el curso en 30 segundos. Es argentina: escucha cómo explica antes de comprar.</p>
+      </div>
+      <div class="video-block video-main reveal" style="--i:1">
+        <a class="video" href="https://vimeo.com/567535965" target="_blank" rel="noopener" data-embed="https://player.vimeo.com/video/567535965?autoplay=1&amp;dnt=1" data-title="Presentación del curso, Estudio La Scala" style="aspect-ratio:1/1">
+          <picture>
+            <source type="image/webp" srcset="img/video-presentacion-720.webp">
+            <img src="img/video-presentacion-720.jpg" width="720" height="720" alt="" loading="lazy" decoding="async">
+          </picture>
+          <span class="play" aria-hidden="true"></span>
+          <span class="sr-only">Reproducir video: presentación del curso, 30 segundos</span>
+        </a>
+        <p class="video-cap">Presentación del curso · 30 s · Vimeo</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block learn" aria-labelledby="learn-title">
+    <div class="container">
+      <h2 id="learn-title" class="reveal" style="--i:0">Lo que aprendes, nivel por nivel</h2>
+      <div class="levels">
+        <div class="level reveal" style="--i:1">
+          <h3>Nivel 1</h3>
+          <ul class="dots">
+            <li>Las bases de la técnica vocal.</li>
+            <li>Cómo funcionan las partes del cuerpo que intervienen al producir la voz.</li>
+            <li>Ejercicios de relajación, respiración, calentamiento y enfriamiento vocal.</li>
+          </ul>
+        </div>
+        <div class="level reveal" style="--i:2">
+          <h3>Nivel 2</h3>
+          <ul class="dots">
+            <li>Repasas a fondo lo esencial del nivel 1.</li>
+            <li>Temas intermedios y avanzados de técnica vocal.</li>
+            <li>Descubres tu clasificación vocal.</li>
+            <li>Ejercicios de voz de pecho, de cabeza y falsete.</li>
+            <li>Vibrato, resonancia y proyección de la voz.</li>
+            <li>Un entrenamiento diario para practicar.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="extra reveal" style="--i:3">
+        <picture class="extra-media">
+          <source type="image/webp" srcset="img/bonos-720.webp 720w, img/bonos-1200.webp 1200w" sizes="(min-width: 960px) 40vw, 100vw">
+          <img src="img/bonos-1200.jpg" width="1200" height="468" alt="El curso, el e-book “Para aprender a cantar” y la masterclass “Tips para aprender a cantar”." loading="lazy" decoding="async">
+        </picture>
+        <div class="extra-text">
+          <h3>Además</h3>
+          <p>Dos bonos: el e-book “Para aprender a cantar” y la masterclass “Tips para aprender a cantar”. Las clases son videos grabados, con material en PDF y mapas mentales.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block field pace-band" aria-labelledby="pace-title">
+    <div class="container pace-cols">
+      <div>
+        <h2 id="pace-title" class="reveal" style="--i:0">Tu ritmo de práctica</h2>
+        <form class="pace reveal" style="--i:1" onsubmit="return false">
+          <fieldset>
+            <legend>¿Cuántos días a la semana puedes practicar?</legend>
+            <div class="pace-opts">
+              <label><input class="sr-only" type="radio" name="days" value="1"><span>1</span></label>
+              <label><input class="sr-only" type="radio" name="days" value="2"><span>2</span></label>
+              <label><input class="sr-only" type="radio" name="days" value="3"><span>3</span></label>
+              <label><input class="sr-only" type="radio" name="days" value="4"><span>4</span></label>
+              <label><input class="sr-only" type="radio" name="days" value="5" checked><span>5</span></label>
+              <label><input class="sr-only" type="radio" name="days" value="6"><span>6</span></label>
+              <label><input class="sr-only" type="radio" name="days" value="7"><span>7</span></label>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+      <div class="pace-result reveal" style="--i:2">
+        <p class="pace-out" aria-live="polite">Con 5 días por semana, ves todo el curso en unas 4 semanas.</p>
+        <div class="pace-grid" aria-hidden="true">
+          <div class="pace-row"><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="pace-row"><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="pace-row"><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="pace-row"><span></span><span></span></div>
+        </div>
+        <p class="pace-note">Según la escuela: con una clase al día terminas el curso en unos 17 días.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block facts" aria-labelledby="facts-title">
+    <div class="container">
+      <h2 id="facts-title" class="reveal" style="--i:0">Antes de comprar</h2>
+      <dl class="reveal" style="--i:1">
+        <dt>Quién enseña</dt>
+        <dd>Noelia Gaspar Gandosi, profesora de canto argentina, de Estudio La Scala en Buenos Aires.</dd>
+        <dt>Cómo son las clases</dt>
+        <dd>Grabadas en video. Las ves cuando quieras y avanzas a tu ritmo.</dd>
+        <dt>Qué no incluye</dt>
+        <dd>No hay corrección individual de tu voz: practicas por tu cuenta con los ejercicios de cada clase.</dd>
+        <dt>Quién vende el curso</dt>
+        <dd>Estudio La Scala, a través de Hotmart. Nosotros lo recomendamos como afiliados.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="block price-band" id="precio" aria-labelledby="price-title">
+    <div class="price-main field reveal" style="--i:0">
+      <h2 id="price-title">Precio</h2>
+      <p class="price">$578.84<span> MXN</span></p>
+      <p class="terms">IVA incluido. O en 2 pagos de $360.73 con tarjeta de crédito (total $721.46, con recargo).</p>
+      <p class="pay">Pagas con tarjeta de débito o crédito, en efectivo en OXXO, con Mercado Pago o con Kueski Pay.</p>
+      <a class="btn btn--light" href="https://go.hotmart.com/G108733080J?dp=1" data-checkout="precio">Ver el curso en Hotmart</a>
+      <p class="note">Precio para México. Si compras desde otro país, Hotmart te muestra el precio en tu moneda.</p>
+    </div>
+    <div class="price-side reveal" style="--i:1">
+      <h3>Garantía de 7 días</h3>
+      <p>Si el curso no es para ti, pides el reembolso desde tu cuenta de Hotmart dentro de los 7 días posteriores a la compra.</p>
+      <div class="disc" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="block faq" aria-labelledby="faq-title">
+    <div class="container">
+      <h2 id="faq-title" class="reveal" style="--i:0">Preguntas frecuentes</h2>
+      <div class="faq-list reveal" style="--i:1">
+        <details name="faq" open>
+          <summary>¿Necesito saber música o tener experiencia?</summary>
+          <p>No. El curso empieza por las bases de la técnica vocal, en el nivel 1.</p>
+        </details>
+        <details name="faq">
+          <summary>¿Las clases son en vivo?</summary>
+          <p>No. Todas las clases están grabadas: las ves en el horario que te acomode.</p>
+        </details>
+        <details name="faq">
+          <summary>¿La profesora revisa cómo canto?</summary>
+          <p>No. El curso no incluye corrección individual de tu voz. Practicas con los ejercicios de cada clase.</p>
+        </details>
+        <details name="faq">
+          <summary>¿Cómo puedo pagar?</summary>
+          <p>Pagas con tarjeta de débito o crédito, en efectivo en OXXO, con Mercado Pago o con Kueski Pay. Con tarjeta de crédito también puedes pagar en 2 pagos mensuales (total $721.46, con recargo).</p>
+        </details>
+        <details name="faq">
+          <summary>¿Qué pasa si el curso no es para mí?</summary>
+          <p>Tienes 7 días de garantía: pides el reembolso desde tu cuenta de Hotmart dentro de ese plazo.</p>
+        </details>
+        <details name="faq">
+          <summary>¿Quién vende el curso?</summary>
+          <p>Estudio La Scala, la escuela de la profesora, a través de Hotmart. Esta página es de un afiliado que recomienda el curso.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block final" aria-labelledby="final-title">
+    <div class="container">
+      <div>
+        <h2 id="final-title" class="reveal" style="--i:0">Empieza por el nivel 1</h2>
+        <p class="reveal" style="--i:1">$578.84 MXN, IVA incluido · Garantía de 7 días</p>
+      </div>
+      <div class="reveal" style="--i:2"><a class="btn" href="https://go.hotmart.com/G108733080J?dp=1" data-checkout="final">Ver el curso en Hotmart</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p class="mark" aria-hidden="true">desde cero</p>
+    <div class="legal">
+      <p>Somos afiliados: recomendamos este curso y recibimos una comisión si lo compras. La compra se realiza en Hotmart, la plataforma del productor.</p>
+      <p>Este sitio no forma parte del sitio web de Facebook ni de Meta Platforms, Inc. Además, este sitio no está respaldado por Facebook ni por Meta de ninguna manera. Facebook es una marca registrada de Meta Platforms, Inc.</p>
+      <nav aria-label="Legal">
+        <a href="../privacidad.html">Aviso de privacidad</a>
+        <a href="../">Inicio</a>
+      </nav>
+      <p>© 2026</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    items.forEach(function (el) { el.classList.add('is-in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-in');
+      io.unobserve(entry.target);
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
+  items.forEach(function (el) { io.observe(el); });
+})();
+
+(function () {
+  var TOTAL = 17;
+  var form = document.querySelector('.pace');
+  var out = document.querySelector('.pace-out');
+  var grid = document.querySelector('.pace-grid');
+  form.addEventListener('change', function () {
+    var checked = form.querySelector('input[name="days"]:checked');
+    if (!checked) return;
+    var d = parseInt(checked.value, 10);
+    var w = Math.ceil(TOTAL / d);
+    var text;
+    if (d === 7) text = 'Con una clase al día, ves todo el curso en unos 17 días.';
+    else if (d === 1) text = 'Con 1 día por semana, ves todo el curso en unas 17 semanas.';
+    else text = 'Con ' + d + ' días por semana, ves todo el curso en unas ' + w + ' semanas.';
+    out.textContent = text;
+
+    var frag = document.createDocumentFragment();
+    for (var left = TOTAL; left > 0; left -= d) {
+      var row = document.createElement('div');
+      row.className = 'pace-row';
+      for (var k = 0; k < Math.min(d, left); k++) row.appendChild(document.createElement('span'));
+      frag.appendChild(row);
+    }
+    grid.replaceChildren(frag);
+  });
+})();
+
+// Fachada dos vídeos: o player de terceiros só carrega depois do toque.
+document.querySelectorAll('a.video').forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    var frame = document.createElement('div');
+    frame.className = 'video-frame';
+    frame.style.aspectRatio = a.style.aspectRatio;
+    var iframe = document.createElement('iframe');
+    iframe.src = a.dataset.embed;
+    iframe.title = a.dataset.title;
+    iframe.setAttribute('allow', 'autoplay; fullscreen; picture-in-picture; encrypted-media');
+    iframe.setAttribute('allowfullscreen', '');
+    iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+    iframe.style.cssText = 'width:100%;height:100%;border:0';
+    frame.appendChild(iframe);
+    a.replaceWith(frame);
+    iframe.focus();
+  });
+});
+
+(function () {
+  var NOME = 'Clases de canto desde cero';
+  var VALOR = 578.84;
+  var links = document.querySelectorAll('a[data-checkout]');
+
+  // A Hotmart grava o parâmetro src como "Origem" da venda; levamos o utm_content do anúncio até ele.
+  var adSrc = '';
+  try {
+    var raw = new URLSearchParams(window.location.search).get('utm_content') || '';
+    adSrc = raw.replace(/[^A-Za-z0-9_-]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 50);
+  } catch (err) { adSrc = ''; }
+  if (adSrc) {
+    links.forEach(function (a) {
+      var u = new URL(a.href);
+      u.searchParams.set('src', adSrc);
+      a.href = u.toString();
+    });
+  }
+
+  links.forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      // Segundo clique durante o redirecionamento: não registra de novo nem navega duas vezes.
+      if (a.dataset.going) { e.preventDefault(); return; }
+      var data = { content_name: NOME, value: VALOR, currency: 'MXN', placement: a.dataset.checkout, src: adSrc || undefined };
+      // O stub do snippet sempre existe; callMethod só aparece quando o fbevents.js carregou de fato.
+      var tracked = typeof window.fbq === 'function' && typeof window.fbq.callMethod === 'function';
+      if (typeof window.fbq === 'function') window.fbq('trackCustom', 'ClickCheckout', data);
+      // Clique com modificador ou botão do meio abre em outra aba: só registra, não intercepta.
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      if (!tracked) return;
+      e.preventDefault();
+      a.dataset.going = '1';
+      a.setAttribute('aria-busy', 'true');
+      // Dá tempo ao pixel de enviar o evento antes de sair da página.
+      setTimeout(function () { window.location.href = a.href; }, 300);
+    });
+  });
+  window.addEventListener('pageshow', function () {
+    links.forEach(function (a) {
+      delete a.dataset.going;
+      a.removeAttribute('aria-busy');
+    });
+  });
+})();
+</script>
+</body>
+</html>
