@@ -557,8 +557,9 @@ footer{margin-top:96px;padding:48px 0;overflow:hidden}
   // A Hotmart grava o parâmetro src como "Origem" da venda; levamos o utm_content do anúncio até ele.
   var adSrc = '';
   try {
-    var raw = new URLSearchParams(window.location.search).get('utm_content') || '';
-    adSrc = raw.replace(/[^A-Za-z0-9_-]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 50);
+    // Acento vira a letra base; o resto que não for letra, número ou _ vira _.
+    var raw = (new URLSearchParams(window.location.search).get('utm_content') || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    adSrc = raw.replace(/[^A-Za-z0-9_]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 50);
   } catch (err) { adSrc = ''; }
   if (adSrc) {
     links.forEach(function (a) {
